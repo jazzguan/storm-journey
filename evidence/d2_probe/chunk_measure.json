@@ -1,0 +1,92 @@
+{
+ "measuredAt": "2026-11-24T09:03:17Z",
+ "datasets": {
+  "fine025": {
+   "time_index_20190809T00Z": 531240,
+   "time_units": "hours since 1959-01-01 00:00:00",
+   "q_shape": [
+    552264,
+    37,
+    721,
+    1440
+   ],
+   "q_chunks": [
+    1,
+    37,
+    721,
+    1440
+   ],
+   "q_chunk_bytes": 102191654
+  },
+  "med070": {
+   "time_index_20190809T00Z": 88540,
+   "time_units": "hours since 1959-01-01",
+   "q_shape": [
+    92044,
+    13,
+    512,
+    256
+   ],
+   "q_chunks": [
+    8,
+    13,
+    512,
+    256
+   ],
+   "q_chunk_bytes": null,
+   "download": {
+    "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/1959-2022-6h-512x256_equiangular_conservative.zarr/specific_humidity/11067.0.0.0",
+    "bytes": 42915287,
+    "seconds": 118.85,
+    "MBps": 0.36,
+    "chunk_key": "11067.0.0.0",
+    "dtype": "<f4",
+    "chunk_shape": [
+     8,
+     13,
+     512,
+     256
+    ]
+   },
+   "q_range": [
+    -1.1923020792892203e-05,
+    0.02732781134545803
+   ]
+  },
+  "coarse15": {
+   "time_index_20190809T00Z": 531240,
+   "time_units": "hours since 1959-01-01",
+   "q_shape": [
+    552264,
+    37,
+    240,
+    121
+   ],
+   "q_chunks": [
+    8,
+    37,
+    240,
+    121
+   ],
+   "q_chunk_bytes": null,
+   "download": {
+    "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/1959-2022-1h-240x121_equiangular_with_poles_conservative.zarr/specific_humidity/66405.0.0.0",
+    "bytes": 26878953,
+    "seconds": 102.8,
+    "MBps": 0.26,
+    "chunk_key": "66405.0.0.0",
+    "dtype": "<f4",
+    "chunk_shape": [
+     8,
+     37,
+     240,
+     121
+    ]
+   },
+   "q_range": [
+    -2.2326210000755964e-06,
+    0.026261355727910995
+   ]
+  }
+ }
+}

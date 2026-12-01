@@ -1,0 +1,10 @@
+PASS A 原始CSV SHA-256 与 storms.json 一致  83bf4b39a266b327
+PASS B 利奇马10个时次逐字段独立对照  全部一致
+PASS C1 审计表'原始时次'口径=任意机构含O（与机构位口径不同）  anyO=54698, cmaO=38560, tokyoO=41861；JSON originalPoints=52701
+PASS C2 'CMA缺测@原始时次'两种口径数值不同（统计标签需修正）  anyO口径=12213（JSON=10216）, CMA位口径=19
+PASS D LANDFALL==0 时次数(22) != 连续陆地段数(3) != 官方登陆次数(2)  时次=22, 段=3, 官方公布登陆=2（温岭/黄岛，见CMA通报）
+PASS E maxCat=9 的风暴存在（层次分类须把温带单列，不能排在超强台风之上）  4 场: OGDEN1984, UNNAMED1985, SON-TINH2024, BARIJAT2024
+PASS F 复现：空风速在抽查表被格式化为 0.0（数据本身为 null）  idx0 cma_json=None 但抽查表 m/s 列=0.0
+PASS G 24h强度变化存在足够同口径配对（M2 特征可行）  CMA原始时次=38541, 严格24h配对=33003
+
+8/8 checks -> evidence/d1_audit_v2/audit.json

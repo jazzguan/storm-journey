@@ -1,0 +1,110 @@
+{
+ "measuredAt": "2026-11-24T09:21:58Z",
+ "datasets": {
+  "fine025": {
+   "time_index_20190809T00Z": 531240,
+   "time_units": "hours since 1959-01-01 00:00:00",
+   "q_shape": [
+    552264,
+    37,
+    721,
+    1440
+   ],
+   "q_chunks": [
+    1,
+    37,
+    721,
+    1440
+   ],
+   "q_chunk_bytes": 102191654,
+   "download": {
+    "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/specific_humidity/531240.0.0.0",
+    "bytes": 102191654,
+    "seconds": 7.79,
+    "MBps": 13.12,
+    "chunk_key": "531240.0.0.0",
+    "dtype": "<f4",
+    "chunk_shape": [
+     1,
+     37,
+     721,
+     1440
+    ]
+   },
+   "q_range": [
+    -7.107388228178024e-06,
+    0.027765311300754547
+   ]
+  },
+  "med070": {
+   "time_index_20190809T00Z": 88540,
+   "time_units": "hours since 1959-01-01",
+   "q_shape": [
+    92044,
+    13,
+    512,
+    256
+   ],
+   "q_chunks": [
+    8,
+    13,
+    512,
+    256
+   ],
+   "q_chunk_bytes": null,
+   "download": {
+    "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/1959-2022-6h-512x256_equiangular_conservative.zarr/specific_humidity/11067.0.0.0",
+    "bytes": 42915287,
+    "seconds": 5.62,
+    "MBps": 7.64,
+    "chunk_key": "11067.0.0.0",
+    "dtype": "<f4",
+    "chunk_shape": [
+     8,
+     13,
+     512,
+     256
+    ]
+   },
+   "q_range": [
+    -1.1923020792892203e-05,
+    0.02732781134545803
+   ]
+  },
+  "coarse15": {
+   "time_index_20190809T00Z": 531240,
+   "time_units": "hours since 1959-01-01",
+   "q_shape": [
+    552264,
+    37,
+    240,
+    121
+   ],
+   "q_chunks": [
+    8,
+    37,
+    240,
+    121
+   ],
+   "q_chunk_bytes": null,
+   "download": {
+    "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/1959-2022-1h-240x121_equiangular_with_poles_conservative.zarr/specific_humidity/66405.0.0.0",
+    "bytes": 26878953,
+    "seconds": 3.92,
+    "MBps": 6.85,
+    "chunk_key": "66405.0.0.0",
+    "dtype": "<f4",
+    "chunk_shape": [
+     8,
+     37,
+     240,
+     121
+    ]
+   },
+   "q_range": [
+    -2.2326210000755964e-06,
+    0.026261355727910995
+   ]
+  }
+ }
+}

@@ -1,0 +1,1433 @@
+@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R@R                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                tBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtBtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtFtF◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊H◊HtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJtJLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L◊L•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•M•MtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNtNBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOBOPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoPoP◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P◊P>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q>Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•Q•QRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtRtR€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€R€RBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBS©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©S©STTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<T<ToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToToT£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T£T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T◊T
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U
+U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>U>UrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrUrU•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•U•UŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUŸUVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V@V       
+  ! 7 V ~ Æ · 6JJ6· Æ ~ V 7 !  
+               0 V è · J»M ,bb, M»J· è V 0             > v ” `(,`®‹Ã((Ã‹®`,(`” v >         ! G è Ê,˘P	Ö
+Á~ÀÀ~ÁÖ
+	P˘,Êè G !       G ô 6M‹`	ÁsE€..€EsÁ`	‹M6ô G    
+  > è 6t™(Û
+sÜ$TÏ@@ÏT$ÜsÛ
+(™t6è >  
+  0 v M™oÁõ.ù@…Æ˝˝Æ…@ù.õÁo™Mv 0  ! V ” Ê(Á‰û…ÆV+rr+VÆ…û‰Á(Ê” V ! 7 è `,‹Û
+õ‰Ï∑¨“!˘oo˘!“¨∑Ï‰õÛ
+‹,`è 7 V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V ~ J,PÁù…¨räÇ ‘!#$I$I$$#‘!Ç är¨…ùÁP,J~ Æ »`	sÜ@Æ“!Ç 7"$ﬂ$ä%Ë%Ë%ä%ﬂ$$7"Ç !“Æ@Üs	`»Æ · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M·  ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ 6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘+ÆÏ€~Ã,6Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJJb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘+ÆÏ€~Ã,6 ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· Æ »`	sÜ@Æ“!Ç 7"$ﬂ$ä%Ë%Ë%ä%ﬂ$$7"Ç !“Æ@Üs	`»Æ ~ J,PÁù…¨räÇ ‘!#$I$I$$#‘!Ç är¨…ùÁP,J~ V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V 7 è `,‹Û
+õ‰Ï∑¨“!˘oo˘!“¨∑Ï‰õÛ
+‹,`è 7 ! V ” Ê(Á‰û…ÆV+rr+VÆ…û‰Á(Ê” V !  0 v M™oÁõ.ù@…Æ˝˝Æ…@ù.õÁo™Mv 0  
+  > è 6t™(Û
+sÜ$TÏ@@ÏT$ÜsÛ
+(™t6è >  
+    G ô 6M‹`	ÁsE€..€EsÁ`	‹M6ô G       ! G è Ê,˘P	Ö
+Á~ÀÀ~ÁÖ
+	P˘,Êè G !         > v ” `(,`®‹Ã((Ã‹®`,(`” v >             0 V è · J»M ,bb, M»J· è V 0               
+  ! 7 V ~ Æ · 6JJ6· Æ ~ V 7 !  
+               0 V è · J»M ,bb, M»J· è V 0            ! B ~ · xMb™P(oo(P™bMx· ~ B !        % P £ 6(ú®(º	j~ss~jº	(®ú(6£ P %      % V π x ˘(Ö
+ÀõE.‰HH‰.EõÀÖ
+(˘ xπ V %    ! P π ë,`	~.$ûô]……]ôû$.~`	,ëπ P !   B £ x,o
+sé$@=Æ¨s··s¨Æ=@$és
+o,x£ B  0 ~ 6 
+œ.T…˝·rd!ää!dr·˝…T.œ
+ 6~ 0 V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ»™º	õ$=·! !$Ë%(D)b*B+Ω+Ω+B+b*D)(Ë%$ !!·=$õº	™»MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM P~.ô¨dŒ $L&°(b* ,-∞-..∞-- ,b*°(L&$Œ d¨ô.~P ,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,bosH…·ä‘!ﬂ$£'ù)Ω+-.Ê.[/[/Ê..-Ω+ù)£'ﬂ$‘!ä·…HsobbosH…·ä‘!ﬂ$£'ù)Ω+-.Ê.[/[/Ê..-Ω+ù)£'ﬂ$‘!ä·…Hsob,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(, P~.ô¨dŒ $L&°(b* ,-∞-..∞-- ,b*°(L&$Œ d¨ô.~P MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM»™º	õ$=·! !$Ë%(D)b*B+Ω+Ω+B+b*D)(Ë%$ !!·=$õº	™»Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ· M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V 0 ~ 6 
+œ.T…˝·rd!ää!dr·˝…T.œ
+ 6~ 0  B £ x,o
+sé$@=Æ¨s··s¨Æ=@$és
+o,x£ B   ! P π ë,`	~.$ûô]……]ôû$.~`	,ëπ P !    % V π x ˘(Ö
+ÀõE.‰HH‰.EõÀÖ
+(˘ xπ V %      % P £ 6(ú®(º	j~ss~jº	(®ú(6£ P %        ! B ~ · xMb™P(oo(P™bMx· ~ B !            0 V è · J»M ,bb, M»J· è V 0             > v ” `(,`®‹Ã((Ã‹®`,(`” v >         % P £ 6(ú®(º	j~ss~jº	(®ú(6£ P %      ( [ ∆ ë˙NoÛ
+éÜH≤≤HÜéÛ
+oN˙ë∆ [ (    % [ ” »ú‹
+‰@]=∑∑=]@‰
+‹ú»” [ %   P ∆ »ŸÃjõÜT]c¨·“++“·¨c]TÜõjÃŸ»∆ P  > £ ëúÃÁÉ≤ôcsr¿˘Ì: : Ì˘¿rscô≤ÉÁÃúë£ > v 6˙‹jÉ$]R+!: w!†"â#$$â#†"w!: !+R]$Éj‹˙6v ” (N
+õ≤]¨æow!â#ﬂ$Ë%∑&)')'∑&Ë%ﬂ$â#w!oæ¨]≤õ
+N(” `úoÜôRæÌ7"ë$L&((ù)¸)¸)ù)((L&ë$7"ÌæRôÜoú`(®Û
+Tc+o7"ﬂ$)'(b*Ω+f,±,±,f,Ω+b*()'ﬂ$7"o+cTÛ
+®(,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,`º	cr: â#L&(B+-x.ÿ/v0¡0¡0v0ÿ/x.-B+(L&â#: rcº	`®jé@¨¿w!ﬂ$(b*±,x./01ƒ1&2&2ƒ11/0x.±,b*(ﬂ$w!¿¨@éj®‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹ÃH=“Ìâ#∑&ù)f,x.v0ƒ1˛2Û3=4=4Û3˛2ƒ1v0x.f,ù)∑&â#Ì“=HÃ(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s((s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(ÃH=“Ìâ#∑&ù)f,x.v0ƒ1˛2Û3=4=4Û3˛2ƒ1v0x.f,ù)∑&â#Ì“=HÃ‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹®jé@¨¿w!ﬂ$(b*±,x./01ƒ1&2&2ƒ11/0x.±,b*(ﬂ$w!¿¨@éj®`º	cr: â#L&(B+-x.ÿ/v0¡0¡0v0ÿ/x.-B+(L&â#: rcº	`,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,(®Û
+Tc+o7"ﬂ$)'(b*Ω+f,±,±,f,Ω+b*()'ﬂ$7"o+cTÛ
+®(`úoÜôRæÌ7"ë$L&((ù)¸)¸)ù)((L&ë$7"ÌæRôÜoú`” (N
+õ≤]¨æow!â#ﬂ$Ë%∑&)')'∑&Ë%ﬂ$â#w!oæ¨]≤õ
+N(” v 6˙‹jÉ$]R+!: w!†"â#$$â#†"w!: !+R]$Éj‹˙6v > £ ëúÃÁÉ≤ôcsr¿˘Ì: : Ì˘¿rscô≤ÉÁÃúë£ >  P ∆ »ŸÃjõÜT]c¨·“++“·¨c]TÜõjÃŸ»∆ P   % [ ” »ú‹
+‰@]=∑∑=]@‰
+‹ú»” [ %    ( [ ∆ ë˙NoÛ
+éÜH≤≤HÜéÛ
+oN˙ë∆ [ (      % P £ 6(ú®(º	j~ss~jº	(®ú(6£ P %         > v ” `(,`®‹Ã((Ã‹®`,(`” v >         ! G è Ê,˘P	Ö
+Á~ÀÀ~ÁÖ
+	P˘,Êè G !      % V π x ˘(Ö
+ÀõE.‰HH‰.EõÀÖ
+(˘ xπ V %    % [ ” »ú‹
+‰@]=∑∑=]@‰
+‹ú»” [ %  ! V ” Ê(Á‰û…ÆV+rr+VÆ…û‰Á(Ê” V ! G π »o~Eù]˝VäÌÇ Œ Œ Ç ÌäV˝]ùE~o»π G è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè  ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ Ê˘
+ù∑Väw!I$L&W(ù)Œ*Ω+ , ,Ω+Œ*ù)W(L&I$w!äV∑ù
+˘Ê,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,˘Ö
+û˝Œ I$)'ù) ,∞-[/v01h1h11v0[/∞- ,ù))'I$Œ ˝ûÖ
+˘PÀ‰…Vo#L&D) ,./0h1é2t3Û3Û3t3é2h1/0. ,D)L&#oV…‰ÀP	õÆ !ﬂ$W(B+∞-/0ƒ1t3Ö4$5{5{5$5Ö4t3ƒ1/0∞-B+W(ﬂ$ !Æõ	Ö
+E@ä†"L&ù)±,[/h1t3“4ÿ5•677•6ÿ5“4t3h1[/±,ù)L&†"ä@EÖ
+Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á~‰=+Ç ë$W(Ω+x.1t3$5•68ï8‚8‚8ï88•6$5t31x.Ω+W(ë$Ç +=‰~ÀH∑rŒ ﬂ$°( ,Ê.h1Û3{57L8‚85959‚8L87{5Û3h1Ê. ,°(ﬂ$Œ r∑HÀÀH∑rŒ ﬂ$°( ,Ê.h1Û3{57L8‚85959‚8L87{5Û3h1Ê. ,°(ﬂ$Œ r∑HÀ~‰=+Ç ë$W(Ω+x.1t3$5•68ï8‚8‚8ï88•6$5t31x.Ω+W(ë$Ç +=‰~Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].ÁÖ
+E@ä†"L&ù)±,[/h1t3“4ÿ5•677•6ÿ5“4t3h1[/±,ù)L&†"ä@EÖ
+	õÆ !ﬂ$W(B+∞-/0ƒ1t3Ö4$5{5{5$5Ö4t3ƒ1/0∞-B+W(ﬂ$ !Æõ	PÀ‰…Vo#L&D) ,./0h1é2t3Û3Û3t3é2h1/0. ,D)L&#oV…‰ÀP˘Ö
+û˝Œ I$)'ù) ,∞-[/v01h1h11v0[/∞- ,ù))'I$Œ ˝ûÖ
+˘,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,Ê˘
+ù∑Väw!I$L&W(ù)Œ*Ω+ , ,Ω+Œ*ù)W(L&I$w!äV∑ù
+˘Ê ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè G π »o~Eù]˝VäÌÇ Œ Œ Ç ÌäV˝]ùE~o»π G ! V ” Ê(Á‰û…ÆV+rr+VÆ…û‰Á(Ê” V !  % [ ” »ú‹
+‰@]=∑∑=]@‰
+‹ú»” [ %    % V π x ˘(Ö
+ÀõE.‰HH‰.EõÀÖ
+(˘ xπ V %      ! G è Ê,˘P	Ö
+Á~ÀÀ~ÁÖ
+	P˘,Êè G !       G ô 6M‹`	ÁsE€..€EsÁ`	‹M6ô G     ! P π ë,`	~.$ûô]……]ôû$.~`	,ëπ P !   P ∆ »ŸÃjõÜT]c¨·“++“·¨c]TÜõjÃŸ»∆ P  G π »o~Eù]˝VäÌÇ Œ Œ Ç ÌäV˝]ùE~o»π G ô ëŸoÀ€û·dÌw!#I$ﬂ$2%2%ﬂ$I$#w!Ìd·û€ÀoŸëô 6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘+ÆÏ€~Ã,6MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM`	õù+Ì#Ë%°(Œ*±,.[//0v0v0/0[/.±,Œ*°(Ë%#Ì+ùõ`	‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹`	T˝dw!2%°(Ω+.v0&2Û3“4{5ÿ5ÿ5{5“4Û3&2v0.Ω+°(2%w!d˝T`	Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Ás$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$sû¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨ûEô·ÌI$W( ,[/&2“47‚8Q:®;[<§<§<[<®;Q:‚87“4&2[/ ,W(I$Ì·ôE€]“Ç ﬂ$(±,/0˛2{58é9.;[<Û<G=G=Û<[<.;é98{5˛2/0±,(ﬂ$Ç “]€.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +…..…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….€]“Ç ﬂ$(±,/0˛2{58é9.;[<Û<G=G=Û<[<.;é98{5˛2/0±,(ﬂ$Ç “]€Eô·ÌI$W( ,[/&2“47‚8Q:®;[<§<§<[<®;Q:‚87“4&2[/ ,W(I$Ì·ôEû¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨ûs$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$sÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á`	T˝dw!2%°(Ω+.v0&2Û3“4{5ÿ5ÿ5{5“4Û3&2v0.Ω+°(2%w!d˝T`	‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹`	õù+Ì#Ë%°(Œ*±,.[//0v0v0/0[/.±,Œ*°(Ë%#Ì,ùõ`	MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘,ÆÏ€~Ã,6ô ëŸoÀ€û·dÌw!#I$ﬂ$2%2%ﬂ$I$#w!Ìd·û€ÀoŸëô G π »o~Eù]˝VäÌÇ Œ Œ Ç ÌäV˝]ùE~o»π G  P ∆ »ŸÃjõÜT]c¨·“++“·¨c]TÜõjÃŸ»∆ P   ! P π ë,`	~.$ûô]……]ôû$.~`	,ëπ P !     G ô 6M‹`	ÁsE€..€EsÁ`	‹M6ô G    
+  > è 6t™(Û
+sÜ$TÏ@@ÏT$ÜsÛ
+(™t6è >  
+  B £ x,o
+sé$@=Æ¨s··s¨Æ=@$és
+o,x£ B  > £ ëúÃÁÉ≤ôcsr¿˘Ì: : Ì˘¿rscô≤ÉÁÃúë£ > è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè 6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘+ÆÏ€~Ã,6toÁéÏ˝æ: #ä%(ù)B+f,-V-V--f,B+ù)(ä%#: æ˝ÏéÁot™
+ÉTÆæÇ $∑&D)Ω+V-Ê./0¡011¡0/0Ê.V-Ω+D)∑&$Ç æÆTÉ
+™(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(Û
+éôs˘#∑&¸)-ÿ/ƒ1Û3$5;67é7é77;6$5Û3ƒ1ÿ/-¸)∑&#˘sôéÛ
+s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$s@so$(Ω+Ê.ƒ1Ö4•6ï8Ï9.;<[<[<<.;Ï9ï8•6Ö4ƒ1Ê.Ω+($os@Ü=r !ä%ù)V-¡0Û3;6ï8Q:<Û<°=>>°=Û<<Q:ï8;6Û3¡0V-ù)ä% !r=Ü$Æ¿†")'B+Ê.&2$58Ï9<G=g>G?√?√?G?g>G=<Ï98$5&2Ê.B+)'†"¿Æ$T¨˘$W(f,/0t3;6‚8.;Û<g>√?j@µ@µ@j@√?g>Û<.;‚8;6t3/0f,W($˘¨TÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏ@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@ÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏT¨˘$W(f,/0t3;6‚8.;Û<g>√?j@µ@µ@j@√?g>Û<.;‚8;6t3/0f,W($˘¨T$Æ¿†")'B+Ê.&2$58Ï9<G=g>G?√?√?G?g>G=<Ï98$5&2Ê.B+)'†"¿Æ$Ü=r !ä%ù)V-¡0Û3;6ï8Q:<Û<°=>>°=Û<<Q:ï8;6Û3¡0V-ù)ä% !r=Ü@so$(Ω+Ê.ƒ1Ö4•6ï8Ï9.;<[<[<<.;Ï9ï8•6Ö4ƒ1Ê.Ω+($os@s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$sÛ
+éôs˘#∑&¸)-ÿ/ƒ1Û3$5;67é7é77;6$5Û3ƒ1ÿ/-¸)∑&#˘sôéÛ
+(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(™
+ÉTÆæÇ $∑&D)Ω+V-Ê./0¡011¡0/0Ê.V-Ω+D)∑&$Ç æÆTÉ
+™toÁéÏ˝æ: #ä%(ù)B+f,-V-V--f,B+ù)(ä%#: æ˝ÏéÁot6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘+ÆÏ€~Ã,6è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè > £ ëúÃÁÉ≤ôcsr¿˘Ì: : Ì˘¿rscô≤ÉÁÃúë£ >  B £ x,o
+sé$@=Æ¨s··s¨Æ=@$és
+o,x£ B  
+  > è 6t™(Û
+sÜ$TÏ@@ÏT$ÜsÛ
+(™t6è >  
+  0 v M™oÁõ.ù@…Æ˝˝Æ…@ù.õÁo™Mv 0  0 ~ 6 
+œ.T…˝·rd!ää!dr·˝…T.œ
+ 6~ 0 v 6˙‹jÉ$]R+!: w!†"â#$$â#†"w!: !+R]$Éj‹˙6v  ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM™
+ÉTÆæÇ $∑&D)Ω+V-Ê./0¡011¡0/0Ê.V-Ω+D)∑&$Ç æÆTÉ
+™oœ$rÇ I$£'b*-[/1é2Û3Ö4“4“4Ö4Û3é21[/-b*£'I$Ç r$œoÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].ÁõTR!†"∑&b*∞-¡0t3{5é7‚8Ï9º:.;.;º:Ï9‚8é7{5t3¡0∞-b*∑&†"!RTõ.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….ù˝!#£'Ω+[/é2{5L8Q:[<°=”>√?#@#@√?”>°=[<Q:L8{5é2[/Ω+£'#!˝ù@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…d†"£' ,/0Û37Ï9§<”>µ@B`C2DyDyD2D`CBµ@”>§<Ï97Û3/0 ,£'†"dÆ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ˝ä$°(-1“4L8.;°=#@µA`CyDElElEEyD`CµA#@°=.;L8“41-°($ä˝˝ä$°(-1“4L8.;°=#@µA`CyDElElEEyD`CµA#@°=.;L8“41-°($ä˝Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æd†"£' ,/0Û37Ï9§<”>µ@B`C2DyDyD2D`CBµ@”>§<Ï97Û3/0 ,£'†"d…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@ù˝!#£'Ω+[/é2{5L8Q:[<°=”>√?#@#@√?”>°=[<Q:L8{5é2[/Ω+£'#!˝ù.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….õTR!†"∑&b*∞-¡0t3{5é7‚8Ï9º:.;.;º:Ï9‚8é7{5t3¡0∞-b*∑&†"!RTõÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Áoœ$rÇ I$£'b*-[/1é2Û3Ö4“4“4Ö4Û3é21[/-b*£'I$Ç r$œo™
+ÉTÆæÇ $∑&D)Ω+V-Ê./0¡011¡0/0Ê.V-Ω+D)∑&$Ç æÆTÉ
+™MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ v 6˙‹jÉ$]R+!: w!†"â#$$â#†"w!: !+R]$Éj‹˙6v 0 ~ 6 
+œ.T…˝·rd!ää!dr·˝…T.œ
+ 6~ 0  0 v M™oÁõ.ù@…Æ˝˝Æ…@ù.õÁo™Mv 0  ! V ” Ê(Á‰û…ÆV+rr+VÆ…û‰Á(Ê” V ! V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V ” (N
+õ≤]¨æow!â#ﬂ$Ë%∑&)')'∑&Ë%ﬂ$â#w!oæ¨]≤õ
+N(” Ê˘
+ù∑Väw!I$L&W(ù)Œ*Ω+ , ,Ω+Œ*ù)W(L&I$w!äV∑ù
+˘Ê`	õù+Ì#Ë%°(Œ*±,.[//0v0v0/0[/.±,Œ*°(Ë%#Ì+ùõ`	(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Áû¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨û‰∑æw!Ë%¸)∞-1=4•6‚8º:[<G=>g>g>>G=[<º:‚8•6=41∞-¸)Ë%w!æ∑‰ûoI$°(±,v0Û3•659®;G=”>#@µ@AAµ@#@”>G=®;59•6Û3v0±,°(I$oû…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!ÆÌﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$ÌVŒ Ë%Œ*[/t37Q:G=#@B2DlEìFzG˘G˘GzGìFlE2DB#@G=Q:7t3[/Œ*Ë%Œ V+w!∑&Ω+/0=48.;>µ@ÎB≈D*FzG@HàHàH@HzG*F≈DÎBµ@>.;8=4/0Ω+∑&w!+r‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!rr‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!r+w!∑&Ω+/0=48.;>µ@ÎB≈D*FzG@HàHàH@HzG*F≈DÎBµ@>.;8=4/0Ω+∑&w!+VŒ Ë%Œ*[/t37Q:G=#@B2DlEìFzG˘G˘GzGìFlE2DB#@G=Q:7t3[/Œ*Ë%Œ VÌﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$ÌÆ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…ûoI$°(±,v0Û3•659®;G=”>#@µ@AAµ@#@”>G=®;59•6Û3v0±,°(I$oû‰∑æw!Ë%¸)∞-1=4•6‚8º:[<G=>g>g>>G=[<º:‚8•6=41∞-¸)Ë%w!æ∑‰û¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨ûÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(`	õù+Ì#Ë%°(Œ*±,.[//0v0v0/0[/.±,Œ*°(Ë%#Ì+ùõ`	Ê˘
+ù∑Väw!I$L&W(ù)Œ*Ω+ , ,Ω+Œ*ù)W(L&I$w!äV∑ù
+˘Ê” (N
+õ≤]¨æow!â#ﬂ$Ë%∑&)')'∑&Ë%ﬂ$â#w!oæ¨]≤õ
+N(” V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V ! V ” Ê(Á‰û…ÆV+rr+VÆ…û‰Á(Ê” V ! 7 è `,‹Û
+õ‰Ï∑¨“!˘oo˘!“¨∑Ï‰õÛ
+‹,`è 7 è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè `úoÜôRæÌ7"ë$L&((ù)¸)¸)ù)((L&ë$7"ÌæRôÜoú`,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹Û
+éôs˘#∑&¸)-ÿ/ƒ1Û3$5;67é7é77;6$5Û3ƒ1ÿ/-¸)∑&#˘sôéÛ
+õTR!†"∑&b*∞-¡0t3{5é7‚8Ï9º:.;.;º:Ï9‚8é7{5t3¡0∞-b*∑&†"!RTõ‰∑æw!Ë%¸)∞-1=4•6‚8º:[<G=>g>g>>G=[<º:‚8•6=41∞-¸)Ë%w!æ∑‰ÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏ∑7")'Ω+ÿ/t3•6é9[<g>j@µAÎBﬁC2D2DﬁCÎBµAj@g>[<é9•6t3ÿ/Ω+)'7"∑¨oë$D)∞-ƒ1{5‚8<g>µ@}B2DE»E*F*F»EE2D}Bµ@g><‚8{5ƒ1∞-D)ë$o¨“ !L&B+ÿ/Û3é7º:°=j@}ByD»EG˘G@H@H˘GG»EyD}Bj@°=º:é7Û3ÿ/B+L& !“†"(±,1$5‚8[<G?µA2D»EzGàH'III'IàHzG»E2DµAG?[<‚8$51±,(†"!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!˘ë$ù)x.˛27º:>AﬁC»E˘G'I@JKîKîKK@J'I˘G»EﬁCA>º:7˛2x.ù)ë$˘oﬂ$¸)Ê.t3é7.;g>ZA2D*F@HI™JîK
+L
+LîK™JI@H*F2DZAg>.;é7t3Ê.¸)ﬂ$ooﬂ$¸)Ê.t3é7.;g>ZA2D*F@HI™JîK
+L
+LîK™JI@H*F2DZAg>.;é7t3Ê.¸)ﬂ$o˘ë$ù)x.˛27º:>AﬁC»E˘G'I@JKîKîKK@J'I˘G»EﬁCA>º:7˛2x.ù)ë$˘!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!†"(±,1$5‚8[<G?µA2D»EzGàH'III'IàHzG»E2DµAG?[<‚8$51±,(†"“ !L&B+ÿ/Û3é7º:°=j@}ByD»EG˘G@H@H˘GG»EyD}Bj@°=º:é7Û3ÿ/B+L& !“¨oë$D)∞-ƒ1{5‚8<g>µ@}B2DE»E*F*F»EE2D}Bµ@g><‚8{5ƒ1∞-D)ë$o¨∑7")'Ω+ÿ/t3•6é9[<g>j@µAÎBﬁC2D2DﬁCÎBµAj@g>[<é9•6t3ÿ/Ω+)'7"∑ÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏ‰∑æw!Ë%¸)∞-1=4•6‚8º:[<G=>g>g>>G=[<º:‚8•6=41∞-¸)Ë%w!æ∑‰õTR!†"∑&b*∞-¡0t3{5é7‚8Ï9º:.;.;º:Ï9‚8é7{5t3¡0∞-b*∑&†"!RTõÛ
+éôs˘#∑&¸)-ÿ/ƒ1Û3$5;67é7é77;6$5Û3ƒ1ÿ/-¸)∑&#˘sôéÛ
+‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,`úoÜôRæÌ7"ë$L&((ù)¸)¸)ù)((L&ë$7"ÌæRôÜoú`è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè 7 è `,‹Û
+õ‰Ï∑¨“!˘oo˘!“¨∑Ï‰õÛ
+‹,`è 7 V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· (®Û
+Tc+o7"ﬂ$)'(b*Ω+f,±,±,f,Ω+b*()'ﬂ$7"o+cTÛ
+®(˘Ö
+û˝Œ I$)'ù) ,∞-[/v01h1h11v0[/∞- ,ù))'I$Œ ˝ûÖ
+˘`	T˝dw!2%°(Ω+.v0&2Û3“4{5ÿ5ÿ5{5“4Û3&2v0.Ω+°(2%w!d˝T`	s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$s.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….ûoI$°(±,v0Û3•659®;G=”>#@µ@AAµ@#@”>G=®;59•6Û3v0±,°(I$oû∑7")'Ω+ÿ/t3•6é9[<g>j@µAÎBﬁC2D2DﬁCÎBµAj@g>[<é9•6t3ÿ/Ω+)'7"∑Ìﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$Ìr‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!r!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!Ì2%b*[/Û38®;”>µAyDìFàH‹IK
+LOLOL
+LK‹IàHìFyDµA”>®;8Û3[/b*2%ÌŒ L&Ω+v0“4‚8§<#@ÎBlE˘GIKOLÊL9M9MÊLOLKI˘GlEÎB#@§<‚8“4v0Ω+L&Œ w!)'f,1{5é9G=µ@ﬁC*FàH@J
+LÊLíMÒMÒMíMÊL
+L@JàH*FﬁCµ@G=é9{51f,)'w!‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!w!)'f,1{5é9G=µ@ﬁC*FàH@J
+LÊLíMÒMÒMíMÊL
+L@JàH*FﬁCµ@G=é9{51f,)'w!Œ L&Ω+v0“4‚8§<#@ÎBlE˘GIKOLÊL9M9MÊLOLKI˘GlEÎB#@§<‚8“4v0Ω+L&Œ Ì2%b*[/Û38®;”>µAyDìFàH‹IK
+LOLOL
+LK‹IàHìFyDµA”>®;8Û3[/b*2%Ì!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!r‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!rÌﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$Ì∑7")'Ω+ÿ/t3•6é9[<g>j@µAÎBﬁC2D2DﬁCÎBµAj@g>[<é9•6t3ÿ/Ω+)'7"∑ûoI$°(±,v0Û3•659®;G=”>#@µ@AAµ@#@”>G=®;59•6Û3v0±,°(I$oû.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$s`	T˝dw!2%°(Ω+.v0&2Û3“4{5ÿ5ÿ5{5“4Û3&2v0.Ω+°(2%w!d˝T`	˘Ö
+û˝Œ I$)'ù) ,∞-[/v01h1h11v0[/∞- ,ù))'I$Œ ˝ûÖ
+˘(®Û
+Tc+o7"ﬂ$)'(b*Ω+f,±,±,f,Ω+b*()'ﬂ$7"o+cTÛ
+®(· M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V ~ J,PÁù…¨räÇ ‘!#$I$I$$#‘!Ç är¨…ùÁP,J~ Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,PÀ‰…Vo#L&D) ,./0h1é2t3Û3Û3t3é2h1/0. ,D)L&#oV…‰ÀPÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á@so$(Ω+Ê.ƒ1Ö4•6ï8Ï9.;<[<[<<.;Ï9ï8•6Ö4ƒ1Ê.Ω+($os@ù˝!#£'Ω+[/é2{5L8Q:[<°=”>√?#@#@√?”>°=[<Q:L8{5é2[/Ω+£'#!˝ù…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…¨oë$D)∞-ƒ1{5‚8<g>µ@}B2DE»E*F*F»EE2D}Bµ@g><‚8{5ƒ1∞-D)ë$o¨r‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!räI$D).é2•6Q:°=µ@`ClEzG’H‹I™JKK™J‹I’HzGlE`Cµ@°=Q:•6é2.D)I$äÇ Ë%B+/0Ö4ï8[<√?}BEzG'I™J
+LòLÊLÊLòL
+L™J'IzGE}B√?[<ï8Ö4/0B+Ë%Ç ‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!#°(∞-é27.;”>BE˘G‹I
+L9MUN4OÆOÆO4OUN9M
+L‹I˘GEB”>.;7é2∞-°(#$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$I$ù)Ê.Û3L8[<#@`C*F’HKÊLUNÆO^P®P®P^PÆOUNÊLK’H*F`C#@[<L8Û3Ê.ù)I$I$ù)Ê.Û3L8[<#@`C*F’HKÊLUNÆO^P®P®P^PÆOUNÊLK’H*F`C#@[<L8Û3Ê.ù)I$$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$#°(∞-é27.;”>BE˘G‹I
+L9MUN4OÆOÆO4OUN9M
+L‹I˘GEB”>.;7é2∞-°(#‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!Ç Ë%B+/0Ö4ï8[<√?}BEzG'I™J
+LòLÊLÊLòL
+L™J'IzGE}B√?[<ï8Ö4/0B+Ë%Ç äI$D).é2•6Q:°=µ@`ClEzG’H‹I™JKK™J‹I’HzGlE`Cµ@°=Q:•6é2.D)I$är‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!r¨oë$D)∞-ƒ1{5‚8<g>µ@}B2DE»E*F*F»EE2D}Bµ@g><‚8{5ƒ1∞-D)ë$o¨…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…ù˝!#£'Ω+[/é2{5L8Q:[<°=”>√?#@#@√?”>°=[<Q:L8{5é2[/Ω+£'#!˝ù@so$(Ω+Ê.ƒ1Ö4•6ï8Ï9.;<[<[<<.;Ï9ï8•6Ö4ƒ1Ê.Ω+($os@Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].ÁPÀ‰…Vo#L&D) ,./0h1é2t3Û3Û3t3é2h1/0. ,D)L&#oV…‰ÀP,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ~ J,PÁù…¨räÇ ‘!#$I$I$$#‘!Ç är¨…ùÁP,J~ Æ »`	sÜ@Æ“!Ç 7"$ﬂ$ä%Ë%Ë%ä%ﬂ$$7"Ç !“Æ@Üs	`»Æ »™º	õ$=·! !$Ë%(D)b*B+Ω+Ω+B+b*D)(Ë%$ !!·=$õº	™»`º	cr: â#L&(B+-x.ÿ/v0¡0¡0v0ÿ/x.-B+(L&â#: rcº	`	õÆ !ﬂ$W(B+∞-/0ƒ1t3Ö4$5{5{5$5Ö4t3ƒ1/0∞-B+W(ﬂ$ !Æõ	s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$sÜ=r !ä%ù)V-¡0Û3;6ï8Q:<Û<°=>>°=Û<<Q:ï8;6Û3¡0V-ù)ä% !r=Ü@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ“ !L&B+ÿ/Û3é7º:°=j@}ByD»EG˘G@H@H˘GG»EyD}Bj@°=º:é7Û3ÿ/B+L& !“!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!Ç Ë%B+/0Ö4ï8[<√?}BEzG'I™J
+LòLÊLÊLòL
+L™J'IzGE}B√?[<ï8Ö4/0B+Ë%Ç 7"(-ƒ1;6Q:>ZAyDG'IKòLíMUN¡N¡NUNíMòLK'IGyDZA>Q:;6ƒ1-(7"$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$ﬂ$b*ÿ/Ö4‚8Û<µ@2DGI
+LíM4O^P˜PKQKQ˜P^P4OíM
+LIG2Dµ@Û<‚8Ö4ÿ/b*ﬂ$ä%B+v0$5é9°=ZA≈D˘G@JòLUNP˜P•QRR•Q˜PPUNòL@J˘G≈DZA°=é9$5v0B+ä%Ë%Ω+¡0{5Ï9>µAE@H™JÊL¡N^PKQRkRkRRKQ^P¡NÊL™J@HEµA>Ï9{5¡0Ω+Ë%Ë%Ω+¡0{5Ï9>µAE@H™JÊL¡N^PKQRkRkRRKQ^P¡NÊL™J@HEµA>Ï9{5¡0Ω+Ë%ä%B+v0$5é9°=ZA≈D˘G@JòLUNP˜P•QRR•Q˜PPUNòL@J˘G≈DZA°=é9$5v0B+ä%ﬂ$b*ÿ/Ö4‚8Û<µ@2DGI
+LíM4O^P˜PKQKQ˜P^P4OíM
+LIG2Dµ@Û<‚8Ö4ÿ/b*ﬂ$$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$7"(-ƒ1;6Q:>ZAyDG'IKòLíMUN¡N¡NUNíMòLK'IGyDZA>Q:;6ƒ1-(7"Ç Ë%B+/0Ö4ï8[<√?}BEzG'I™J
+LòLÊLÊLòL
+L™J'IzGE}B√?[<ï8Ö4/0B+Ë%Ç !$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!“ !L&B+ÿ/Û3é7º:°=j@}ByD»EG˘G@H@H˘GG»EyD}Bj@°=º:é7Û3ÿ/B+L& !“Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@Ü=r !ä%ù)V-¡0Û3;6ï8Q:<Û<°=>>°=Û<<Q:ï8;6Û3¡0V-ù)ä% !r=Üs$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$s	õÆ !ﬂ$W(B+∞-/0ƒ1t3Ö4$5{5{5$5Ö4t3ƒ1/0∞-B+W(ﬂ$ !Æõ	`º	cr: â#L&(B+-x.ÿ/v0¡0¡0v0ÿ/x.-B+(L&â#: rcº	`»™º	õ$=·! !$Ë%(D)b*B+Ω+Ω+B+b*D)(Ë%$ !!·=$õº	™»Æ »`	sÜ@Æ“!Ç 7"$ﬂ$ä%Ë%Ë%ä%ﬂ$$7"Ç !“Æ@Üs	`»Æ · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM®jé@¨¿w!ﬂ$(b*±,x./01ƒ1&2&2ƒ11/0x.±,b*(ﬂ$w!¿¨@éj®Ö
+E@ä†"L&ù)±,[/h1t3“4ÿ5•677•6ÿ5“4t3h1[/±,ù)L&†"ä@EÖ
+û¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨û$Æ¿†")'B+Ê.&2$58Ï9<G=g>G?√?√?G?g>G=<Ï98$5&2Ê.B+)'†"¿Æ$…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…Ìﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$Ì†"(±,1$5‚8[<G?µA2D»EzGàH'III'IàHzG»E2DµAG?[<‚8$51±,(†"Ì2%b*[/Û38®;”>µAyDìFàH‹IK
+LOLOL
+LK‹IàHìFyDµA”>®;8Û3[/b*2%Ì‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$2%Œ*/0“459G=AyDzG‹IOLÒMÆO®PKQ•Q•QKQ®PÆOÒMOL‹IzGyDAG=59“4/0Œ*2%L& ,1ÿ5Q:g>BlEàHK9M4O®P•QkRÿRÿRkR•Q®P4O9MKàHlEBg>Q:ÿ51 ,L&)'±,ƒ1•6.;G?ÎB*F'I
+LÒMPKQkRMS…S…SMSkRKQPÒM
+L'I*FÎBG?.;•6ƒ1±,)'£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£')'±,ƒ1•6.;G?ÎB*F'I
+LÒMPKQkRMS…S…SMSkRKQPÒM
+L'I*FÎBG?.;•6ƒ1±,)'L& ,1ÿ5Q:g>BlEàHK9M4O®P•QkRÿRÿRkR•Q®P4O9MKàHlEBg>Q:ÿ51 ,L&2%Œ*/0“459G=AyDzG‹IOLÒMÆO®PKQ•Q•QKQ®PÆOÒMOL‹IzGyDAG=59“4/0Œ*2%$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!Ì2%b*[/Û38®;”>µAyDìFàH‹IK
+LOLOL
+LK‹IàHìFyDµA”>®;8Û3[/b*2%Ì†"(±,1$5‚8[<G?µA2D»EzGàH'III'IàHzG»E2DµAG?[<‚8$51±,(†"Ìﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$Ì…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…$Æ¿†")'B+Ê.&2$58Ï9<G=g>G?√?√?G?g>G=<Ï98$5&2Ê.B+)'†"¿Æ$û¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨ûÖ
+E@ä†"L&ù)±,[/h1t3“4ÿ5•677•6ÿ5“4t3h1[/±,ù)L&†"ä@EÖ
+®jé@¨¿w!ﬂ$(b*±,x./01ƒ1&2&2ƒ11/0x.±,b*(ﬂ$w!¿¨@éj®MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM· M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M·  ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹  P~.ô¨dŒ $L&°(b* ,-∞-..∞-- ,b*°(L&$Œ d¨ô.~P ‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].ÁEô·ÌI$W( ,[/&2“47‚8Q:®;[<§<§<[<®;Q:‚87“4&2[/ ,W(I$Ì·ôET¨˘$W(f,/0t3;6‚8.;Û<g>√?j@µ@µ@j@√?g>Û<.;‚8;6t3/0f,W($˘¨Td†"£' ,/0Û37Ï9§<”>µ@B`C2DyDyD2D`CBµ@”>§<Ï97Û3/0 ,£'†"dVŒ Ë%Œ*[/t37Q:G=#@B2DlEìFzG˘G˘GzGìFlE2DB#@G=Q:7t3[/Œ*Ë%Œ V!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!Œ L&Ω+v0“4‚8§<#@ÎBlE˘GIKOLÊL9M9MÊLOLKI˘GlEÎB#@§<‚8“4v0Ω+L&Œ #°(∞-é27.;”>BE˘G‹I
+L9MUN4OÆOÆO4OUN9M
+L‹I˘GEB”>.;7é2∞-°(#ﬂ$b*ÿ/Ö4‚8Û<µ@2DGI
+LíM4O^P˜PKQKQ˜P^P4OíM
+LIG2Dµ@Û<‚8Ö4ÿ/b*ﬂ$L& ,1ÿ5Q:g>BlEàHK9M4O®P•QkRÿRÿRkR•Q®P4O9MKàHlEBg>Q:ÿ51 ,L&£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'W(∞-˛28[<j@2DzG@JÊL4O˜PkR…SmT∏T∏TmT…SkR˜P4OÊL@JzG2Dj@[<8˛2∞-W(°(.t3L8§<µ@yD˘G™J9MÆOKQÿR&T∏TUU∏T&TÿRKQÆO9M™J˘GyDµ@§<L8t3.°(°(.t3L8§<µ@yD˘G™J9MÆOKQÿR&T∏TUU∏T&TÿRKQÆO9M™J˘GyDµ@§<L8t3.°(W(∞-˛28[<j@2DzG@JÊL4O˜PkR…SmT∏T∏TmT…SkR˜P4OÊL@JzG2Dj@[<8˛2∞-W(£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'L& ,1ÿ5Q:g>BlEàHK9M4O®P•QkRÿRÿRkR•Q®P4O9MKàHlEBg>Q:ÿ51 ,L&ﬂ$b*ÿ/Ö4‚8Û<µ@2DGI
+LíM4O^P˜PKQKQ˜P^P4OíM
+LIG2Dµ@Û<‚8Ö4ÿ/b*ﬂ$#°(∞-é27.;”>BE˘G‹I
+L9MUN4OÆOÆO4OUN9M
+L‹I˘GEB”>.;7é2∞-°(#Œ L&Ω+v0“4‚8§<#@ÎBlE˘GIKOLÊL9M9MÊLOLKI˘GlEÎB#@§<‚8“4v0Ω+L&Œ !$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!VŒ Ë%Œ*[/t37Q:G=#@B2DlEìFzG˘G˘GzGìFlE2DB#@G=Q:7t3[/Œ*Ë%Œ Vd†"£' ,/0Û37Ï9§<”>µ@B`C2DyDyD2D`CBµ@”>§<Ï97Û3/0 ,£'†"dT¨˘$W(f,/0t3;6‚8.;Û<g>√?j@µ@µ@j@√?g>Û<.;‚8;6t3/0f,W($˘¨TEô·ÌI$W( ,[/&2“47‚8Q:®;[<§<§<[<®;Q:‚87“4&2[/ ,W(I$Ì·ôEÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹ P~.ô¨dŒ $L&°(b* ,-∞-..∞-- ,b*°(L&$Œ d¨ô.~P  ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ 6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘,ÆÏ€~Ã,6,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,ÃH=“Ìâ#∑&ù)f,x.v0ƒ1˛2Û3=4=4Û3˛2ƒ1v0x.f,ù)∑&â#Ì“=HÃ~‰=+Ç ë$W(Ω+x.1t3$5•68ï8‚8‚8ï88•6$5t31x.Ω+W(ë$Ç ,=‰~€]“Ç ﬂ$(±,/0˛2{58é9.;[<Û<G=G=Û<[<.;é98{5˛2/0±,(ﬂ$Ç “]€ÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏÆ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ+w!∑&Ω+/0=48.;>µ@ÎB≈D*FzG@HàHàH@HzG*F≈DÎBµ@>.;8=4/0Ω+∑&w!+˘ë$ù)x.˛27º:>AﬁC»E˘G'I@JKîKîKK@J'I˘G»EﬁCA>º:7˛2x.ù)ë$˘w!)'f,1{5é9G=µ@ﬁC*FàH@J
+LÊLíMÒMÒMíMÊL
+L@JàH*FﬁCµ@G=é9{51f,)'w!$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$ä%B+v0$5é9°=ZA≈D˘G@JòLUNP˜P•QRR•Q˜PPUNòL@J˘G≈DZA°=é9$5v0B+ä%)'±,ƒ1•6.;G?ÎB*F'I
+LÒMPKQkRMS…S…SMSkRKQPÒM
+L'I*FÎBG?.;•6ƒ1±,)'W(∞-˛28[<j@2DzG@JÊL4O˜PkR…SmT∏T∏TmT…SkR˜P4OÊL@JzG2Dj@[<8˛2∞-W((x.Û3ï8Û<A≈D@HKíMP•QMSmTU^U^UUmTMS•QPíMK@H≈DAÛ<ï8Û3x.(D)Ê.=4‚8G=ZAEàHîKÒM^PR…S∏T^UπUπU^U∏T…SR^PÒMîKàHEZAG=‚8=4Ê.D)D)Ê.=4‚8G=ZAEàHîKÒM^PR…S∏T^UπUπU^U∏T…SR^PÒMîKàHEZAG=‚8=4Ê.D)(x.Û3ï8Û<A≈D@HKíMP•QMSmTU^U^UUmTMS•QPíMK@H≈DAÛ<ï8Û3x.(W(∞-˛28[<j@2DzG@JÊL4O˜PkR…SmT∏T∏TmT…SkR˜P4OÊL@JzG2Dj@[<8˛2∞-W()'±,ƒ1•6.;G?ÎB*F'I
+LÒMPKQkRMS…S…SMSkRKQPÒM
+L'I*FÎBG?.;•6ƒ1±,)'ä%B+v0$5é9°=ZA≈D˘G@JòLUNP˜P•QRR•Q˜PPUNòL@J˘G≈DZA°=é9$5v0B+ä%$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$w!)'f,1{5é9G=µ@ﬁC*FàH@J
+LÊLíMÒMÒMíMÊL
+L@JàH*FﬁCµ@G=é9{51f,)'w!˘ë$ù)x.˛27º:>AﬁC»E˘G'I@JKîKîKK@J'I˘G»EﬁCA>º:7˛2x.ù)ë$˘,w!∑&Ω+/0=48.;>µ@ÎB≈D*FzG@HàHàH@HzG*F≈DÎBµ@>.;8=4/0Ω+∑&w!,Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!ÆÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏ€]“Ç ﬂ$(±,/0˛2{58é9.;[<Û<G=G=Û<[<.;é98{5˛2/0±,(ﬂ$Ç “]€~‰=,Ç ë$W(Ω+x.1t3$5•68ï8‚8‚8ï88•6$5t31x.Ω+W(ë$Ç ,=‰~ÃH=“Ìâ#∑&ù)f,x.v0ƒ1˛2Û3=4=4Û3˛2ƒ1v0x.f,ù)∑&â#Ì“=HÃ,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘,ÆÏ€~Ã,6Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJbosH…·ä‘!ﬂ$£'ù)Ω+-.Ê.[/[/Ê..-Ω+ù)£'ﬂ$‘!ä·…Hsob(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(ÀH∑rŒ ﬂ$°( ,Ê.h1Û3{57L8‚85959‚8L87{5Û3h1Ê. ,°(ﬂ$Œ r∑HÀ.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@˝ä$°(-1“4L8.;°=#@µA`CyDElElEEyD`CµA#@°=.;L8“41-°($ä˝r‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!roﬂ$¸)Ê.t3é7.;g>ZA2D*F@HI™JîK
+L
+LîK™JI@H*F2DZAg>.;é7t3Ê.¸)ﬂ$o‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!I$ù)Ê.Û3L8[<#@`C*F’HKÊLUNÆO^P®P®P^PÆOUNÊLK’H*F`C#@[<L8Û3Ê.ù)I$Ë%Ω+¡0{5Ï9>µAE@H™JÊL¡N^PKQRkRkRRKQ^P¡NÊL™J@HEµA>Ï9{5¡0Ω+Ë%£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'°(.t3L8§<µ@yD˘G™J9MÆOKQÿR&T∏TUU∏T&TÿRKQÆO9M™J˘GyDµ@§<L8t3.°(D)Ê.=4‚8G=ZAEàHîKÒM^PR…S∏T^UπUπU^U∏T…SR^PÒMîKàHEZAG=‚8=4Ê.D)ù)[/Ö459°=µAlE’H
+LUN®PkR&TUπUVVπUU&TkR®PUN
+L’HlEµA°=59Ö4[/ù)ù)[/Ö459°=µAlE’H
+LUN®PkR&TUπUVVπUU&TkR®PUN
+L’HlEµA°=59Ö4[/ù)D)Ê.=4‚8G=ZAEàHîKÒM^PR…S∏T^UπUπU^U∏T…SR^PÒMîKàHEZAG=‚8=4Ê.D)°(.t3L8§<µ@yD˘G™J9MÆOKQÿR&T∏TUU∏T&TÿRKQÆO9M™J˘GyDµ@§<L8t3.°(£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'Ë%Ω+¡0{5Ï9>µAE@H™JÊL¡N^PKQRkRkRRKQ^P¡NÊL™J@HEµA>Ï9{5¡0Ω+Ë%I$ù)Ê.Û3L8[<#@`C*F’HKÊLUNÆO^P®P®P^PÆOUNÊLK’H*F`C#@[<L8Û3Ê.ù)I$‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!oﬂ$¸)Ê.t3é7.;g>ZA2D*F@HI™JîK
+L
+LîK™JI@H*F2DZAg>.;é7t3Ê.¸)ﬂ$or‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!r˝ä$°(-1“4L8.;°=#@µA`CyDElElEEyD`CµA#@°=.;L8“41-°($ä˝@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….ÀH∑rŒ ﬂ$°( ,Ê.h1Û3{57L8‚85959‚8L87{5Û3h1Ê. ,°(ﬂ$Œ r∑HÀ(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(bosH…·ä‘!ﬂ$£'ù)Ω+-.Ê.[/[/Ê..-Ω+ù)£'ﬂ$‘!ä·…HsobJb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJJb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJbosH…·ä‘!ﬂ$£'ù)Ω+-.Ê.[/[/Ê..-Ω+ù)£'ﬂ$‘!ä·…Hsob(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(ÀH∑rŒ ﬂ$°( ,Ê.h1Û3{57L8‚85959‚8L87{5Û3h1Ê. ,°(ﬂ$Œ r∑HÀ.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@˝ä$°(-1“4L8.;°=#@µA`CyDElElEEyD`CµA#@°=.;L8“41-°($ä˝r‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!roﬂ$¸)Ê.t3é7.;g>ZA2D*F@HI™JîK
+L
+LîK™JI@H*F2DZAg>.;é7t3Ê.¸)ﬂ$o‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!I$ù)Ê.Û3L8[<#@`C*F’HKÊLUNÆO^P®P®P^PÆOUNÊLK’H*F`C#@[<L8Û3Ê.ù)I$Ë%Ω+¡0{5Ï9>µAE@H™JÊL¡N^PKQRkRkRRKQ^P¡NÊL™J@HEµA>Ï9{5¡0Ω+Ë%£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'°(.t3L8§<µ@yD˘G™J9MÆOKQÿR&T∏TUU∏T&TÿRKQÆO9M™J˘GyDµ@§<L8t3.°(D)Ê.=4‚8G=ZAEàHîKÒM^PR…S∏T^UπUπU^U∏T…SR^PÒMîKàHEZAG=‚8=4Ê.D)ù)[/Ö459°=µAlE’H
+LUN®PkR&TUπUVVπUU&TkR®PUN
+L’HlEµA°=59Ö4[/ù)ù)[/Ö459°=µAlE’H
+LUN®PkR&TUπUVVπUU&TkR®PUN
+L’HlEµA°=59Ö4[/ù)D)Ê.=4‚8G=ZAEàHîKÒM^PR…S∏T^UπUπU^U∏T…SR^PÒMîKàHEZAG=‚8=4Ê.D)°(.t3L8§<µ@yD˘G™J9MÆOKQÿR&T∏TUU∏T&TÿRKQÆO9M™J˘GyDµ@§<L8t3.°(£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'Ë%Ω+¡0{5Ï9>µAE@H™JÊL¡N^PKQRkRkRRKQ^P¡NÊL™J@HEµA>Ï9{5¡0Ω+Ë%I$ù)Ê.Û3L8[<#@`C*F’HKÊLUNÆO^P®P®P^PÆOUNÊLK’H*F`C#@[<L8Û3Ê.ù)I$‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!oﬂ$¸)Ê.t3é7.;g>ZA2D*F@HI™JîK
+L
+LîK™JI@H*F2DZAg>.;é7t3Ê.¸)ﬂ$or‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!r˝ä$°(-1“4L8.;°=#@µA`CyDElElEEyD`CµA#@°=.;L8“41-°($ä˝@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….ÀH∑rŒ ﬂ$°( ,Ê.h1Û3{57L8‚85959‚8L87{5Û3h1Ê. ,°(ﬂ$Œ r∑HÀ(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(bosH…·ä‘!ﬂ$£'ù)Ω+-.Ê.[/[/Ê..-Ω+ù)£'ﬂ$‘!ä·…HsobJb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘,ÆÏ€~Ã,6,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,ÃH=“Ìâ#∑&ù)f,x.v0ƒ1˛2Û3=4=4Û3˛2ƒ1v0x.f,ù)∑&â#Ì“=HÃ~‰=+Ç ë$W(Ω+x.1t3$5•68ï8‚8‚8ï88•6$5t31x.Ω+W(ë$Ç ,=‰~€]“Ç ﬂ$(±,/0˛2{58é9.;[<Û<G=G=Û<[<.;é98{5˛2/0±,(ﬂ$Ç “]€ÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏÆ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ+w!∑&Ω+/0=48.;>µ@ÎB≈D*FzG@HàHàH@HzG*F≈DÎBµ@>.;8=4/0Ω+∑&w!+˘ë$ù)x.˛27º:>AﬁC»E˘G'I@JKîKîKK@J'I˘G»EﬁCA>º:7˛2x.ù)ë$˘w!)'f,1{5é9G=µ@ﬁC*FàH@J
+LÊLíMÒMÒMíMÊL
+L@JàH*FﬁCµ@G=é9{51f,)'w!$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$ä%B+v0$5é9°=ZA≈D˘G@JòLUNP˜P•QRR•Q˜PPUNòL@J˘G≈DZA°=é9$5v0B+ä%)'±,ƒ1•6.;G?ÎB*F'I
+LÒMPKQkRMS…S…SMSkRKQPÒM
+L'I*FÎBG?.;•6ƒ1±,)'W(∞-˛28[<j@2DzG@JÊL4O˜PkR…SmT∏T∏TmT…SkR˜P4OÊL@JzG2Dj@[<8˛2∞-W((x.Û3ï8Û<A≈D@HKíMP•QMSmTU^U^UUmTMS•QPíMK@H≈DAÛ<ï8Û3x.(D)Ê.=4‚8G=ZAEàHîKÒM^PR…S∏T^UπUπU^U∏T…SR^PÒMîKàHEZAG=‚8=4Ê.D)D)Ê.=4‚8G=ZAEàHîKÒM^PR…S∏T^UπUπU^U∏T…SR^PÒMîKàHEZAG=‚8=4Ê.D)(x.Û3ï8Û<A≈D@HKíMP•QMSmTU^U^UUmTMS•QPíMK@H≈DAÛ<ï8Û3x.(W(∞-˛28[<j@2DzG@JÊL4O˜PkR…SmT∏T∏TmT…SkR˜P4OÊL@JzG2Dj@[<8˛2∞-W()'±,ƒ1•6.;G?ÎB*F'I
+LÒMPKQkRMS…S…SMSkRKQPÒM
+L'I*FÎBG?.;•6ƒ1±,)'ä%B+v0$5é9°=ZA≈D˘G@JòLUNP˜P•QRR•Q˜PPUNòL@J˘G≈DZA°=é9$5v0B+ä%$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$w!)'f,1{5é9G=µ@ﬁC*FàH@J
+LÊLíMÒMÒMíMÊL
+L@JàH*FﬁCµ@G=é9{51f,)'w!˘ë$ù)x.˛27º:>AﬁC»E˘G'I@JKîKîKK@J'I˘G»EﬁCA>º:7˛2x.ù)ë$˘,w!∑&Ω+/0=48.;>µ@ÎB≈D*FzG@HàHàH@HzG*F≈DÎBµ@>.;8=4/0Ω+∑&w!,Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!ÆÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏ€]“Ç ﬂ$(±,/0˛2{58é9.;[<Û<G=G=Û<[<.;é98{5˛2/0±,(ﬂ$Ç “]€~‰=,Ç ë$W(Ω+x.1t3$5•68ï8‚8‚8ï88•6$5t31x.Ω+W(ë$Ç ,=‰~ÃH=“Ìâ#∑&ù)f,x.v0ƒ1˛2Û3=4=4Û3˛2ƒ1v0x.f,ù)∑&â#Ì“=HÃ,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘,ÆÏ€~Ã,6 ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹  P~.ô¨dŒ $L&°(b* ,-∞-..∞-- ,b*°(L&$Œ d¨ô.~P ‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].ÁEô·ÌI$W( ,[/&2“47‚8Q:®;[<§<§<[<®;Q:‚87“4&2[/ ,W(I$Ì·ôET¨˘$W(f,/0t3;6‚8.;Û<g>√?j@µ@µ@j@√?g>Û<.;‚8;6t3/0f,W($˘¨Td†"£' ,/0Û37Ï9§<”>µ@B`C2DyDyD2D`CBµ@”>§<Ï97Û3/0 ,£'†"dVŒ Ë%Œ*[/t37Q:G=#@B2DlEìFzG˘G˘GzGìFlE2DB#@G=Q:7t3[/Œ*Ë%Œ V!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!Œ L&Ω+v0“4‚8§<#@ÎBlE˘GIKOLÊL9M9MÊLOLKI˘GlEÎB#@§<‚8“4v0Ω+L&Œ #°(∞-é27.;”>BE˘G‹I
+L9MUN4OÆOÆO4OUN9M
+L‹I˘GEB”>.;7é2∞-°(#ﬂ$b*ÿ/Ö4‚8Û<µ@2DGI
+LíM4O^P˜PKQKQ˜P^P4OíM
+LIG2Dµ@Û<‚8Ö4ÿ/b*ﬂ$L& ,1ÿ5Q:g>BlEàHK9M4O®P•QkRÿRÿRkR•Q®P4O9MKàHlEBg>Q:ÿ51 ,L&£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'W(∞-˛28[<j@2DzG@JÊL4O˜PkR…SmT∏T∏TmT…SkR˜P4OÊL@JzG2Dj@[<8˛2∞-W(°(.t3L8§<µ@yD˘G™J9MÆOKQÿR&T∏TUU∏T&TÿRKQÆO9M™J˘GyDµ@§<L8t3.°(°(.t3L8§<µ@yD˘G™J9MÆOKQÿR&T∏TUU∏T&TÿRKQÆO9M™J˘GyDµ@§<L8t3.°(W(∞-˛28[<j@2DzG@JÊL4O˜PkR…SmT∏T∏TmT…SkR˜P4OÊL@JzG2Dj@[<8˛2∞-W(£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'L& ,1ÿ5Q:g>BlEàHK9M4O®P•QkRÿRÿRkR•Q®P4O9MKàHlEBg>Q:ÿ51 ,L&ﬂ$b*ÿ/Ö4‚8Û<µ@2DGI
+LíM4O^P˜PKQKQ˜P^P4OíM
+LIG2Dµ@Û<‚8Ö4ÿ/b*ﬂ$#°(∞-é27.;”>BE˘G‹I
+L9MUN4OÆOÆO4OUN9M
+L‹I˘GEB”>.;7é2∞-°(#Œ L&Ω+v0“4‚8§<#@ÎBlE˘GIKOLÊL9M9MÊLOLKI˘GlEÎB#@§<‚8“4v0Ω+L&Œ !$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!VŒ Ë%Œ*[/t37Q:G=#@B2DlEìFzG˘G˘GzGìFlE2DB#@G=Q:7t3[/Œ*Ë%Œ Vd†"£' ,/0Û37Ï9§<”>µ@B`C2DyDyD2D`CBµ@”>§<Ï97Û3/0 ,£'†"dT¨˘$W(f,/0t3;6‚8.;Û<g>√?j@µ@µ@j@√?g>Û<.;‚8;6t3/0f,W($˘¨TEô·ÌI$W( ,[/&2“47‚8Q:®;[<§<§<[<®;Q:‚87“4&2[/ ,W(I$Ì·ôEÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹ P~.ô¨dŒ $L&°(b* ,-∞-..∞-- ,b*°(L&$Œ d¨ô.~P  ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM®jé@¨¿w!ﬂ$(b*±,x./01ƒ1&2&2ƒ11/0x.±,b*(ﬂ$w!¿¨@éj®Ö
+E@ä†"L&ù)±,[/h1t3“4ÿ5•677•6ÿ5“4t3h1[/±,ù)L&†"ä@EÖ
+û¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨û$Æ¿†")'B+Ê.&2$58Ï9<G=g>G?√?√?G?g>G=<Ï98$5&2Ê.B+)'†"¿Æ$…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…Ìﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$Ì†"(±,1$5‚8[<G?µA2D»EzGàH'III'IàHzG»E2DµAG?[<‚8$51±,(†"Ì2%b*[/Û38®;”>µAyDìFàH‹IK
+LOLOL
+LK‹IàHìFyDµA”>®;8Û3[/b*2%Ì‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$2%Œ*/0“459G=AyDzG‹IOLÒMÆO®PKQ•Q•QKQ®PÆOÒMOL‹IzGyDAG=59“4/0Œ*2%L& ,1ÿ5Q:g>BlEàHK9M4O®P•QkRÿRÿRkR•Q®P4O9MKàHlEBg>Q:ÿ51 ,L&)'±,ƒ1•6.;G?ÎB*F'I
+LÒMPKQkRMS…S…SMSkRKQPÒM
+L'I*FÎBG?.;•6ƒ1±,)'£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£'£'-&27®;√?`CìFIOLUN^P•QÿR…S&T&T…SÿR•Q^PUNOLIìF`C√?®;7&2-£')'±,ƒ1•6.;G?ÎB*F'I
+LÒMPKQkRMS…S…SMSkRKQPÒM
+L'I*FÎBG?.;•6ƒ1±,)'L& ,1ÿ5Q:g>BlEàHK9M4O®P•QkRÿRÿRkR•Q®P4O9MKàHlEBg>Q:ÿ51 ,L&2%Œ*/0“459G=AyDzG‹IOLÒMÆO®PKQ•Q•QKQ®PÆOÒMOL‹IzGyDAG=59“4/0Œ*2%$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!Ì2%b*[/Û38®;”>µAyDìFàH‹IK
+LOLOL
+LK‹IàHìFyDµA”>®;8Û3[/b*2%Ì†"(±,1$5‚8[<G?µA2D»EzGàH'III'IàHzG»E2DµAG?[<‚8$51±,(†"Ìﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$Ì…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…$Æ¿†")'B+Ê.&2$58Ï9<G=g>G?√?√?G?g>G=<Ï98$5&2Ê.B+)'†"¿Æ$û¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨ûÖ
+E@ä†"L&ù)±,[/h1t3“4ÿ5•677•6ÿ5“4t3h1[/±,ù)L&†"ä@EÖ
+®jé@¨¿w!ﬂ$(b*±,x./01ƒ1&2&2ƒ11/0x.±,b*(ﬂ$w!¿¨@éj®MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM· M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· Æ »`	sÜ@Æ“!Ç 7"$ﬂ$ä%Ë%Ë%ä%ﬂ$$7"Ç !“Æ@Üs	`»Æ »™º	õ$=·! !$Ë%(D)b*B+Ω+Ω+B+b*D)(Ë%$ !!·=$õº	™»`º	cr: â#L&(B+-x.ÿ/v0¡0¡0v0ÿ/x.-B+(L&â#: rcº	`	õÆ !ﬂ$W(B+∞-/0ƒ1t3Ö4$5{5{5$5Ö4t3ƒ1/0∞-B+W(ﬂ$ !Æõ	s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$sÜ=r !ä%ù)V-¡0Û3;6ï8Q:<Û<°=>>°=Û<<Q:ï8;6Û3¡0V-ù)ä% !r=Ü@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ“ !L&B+ÿ/Û3é7º:°=j@}ByD»EG˘G@H@H˘GG»EyD}Bj@°=º:é7Û3ÿ/B+L& !“!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!Ç Ë%B+/0Ö4ï8[<√?}BEzG'I™J
+LòLÊLÊLòL
+L™J'IzGE}B√?[<ï8Ö4/0B+Ë%Ç 7"(-ƒ1;6Q:>ZAyDG'IKòLíMUN¡N¡NUNíMòLK'IGyDZA>Q:;6ƒ1-(7"$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$ﬂ$b*ÿ/Ö4‚8Û<µ@2DGI
+LíM4O^P˜PKQKQ˜P^P4OíM
+LIG2Dµ@Û<‚8Ö4ÿ/b*ﬂ$ä%B+v0$5é9°=ZA≈D˘G@JòLUNP˜P•QRR•Q˜PPUNòL@J˘G≈DZA°=é9$5v0B+ä%Ë%Ω+¡0{5Ï9>µAE@H™JÊL¡N^PKQRkRkRRKQ^P¡NÊL™J@HEµA>Ï9{5¡0Ω+Ë%Ë%Ω+¡0{5Ï9>µAE@H™JÊL¡N^PKQRkRkRRKQ^P¡NÊL™J@HEµA>Ï9{5¡0Ω+Ë%ä%B+v0$5é9°=ZA≈D˘G@JòLUNP˜P•QRR•Q˜PPUNòL@J˘G≈DZA°=é9$5v0B+ä%ﬂ$b*ÿ/Ö4‚8Û<µ@2DGI
+LíM4O^P˜PKQKQ˜P^P4OíM
+LIG2Dµ@Û<‚8Ö4ÿ/b*ﬂ$$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$7"(-ƒ1;6Q:>ZAyDG'IKòLíMUN¡N¡NUNíMòLK'IGyDZA>Q:;6ƒ1-(7"Ç Ë%B+/0Ö4ï8[<√?}BEzG'I™J
+LòLÊLÊLòL
+L™J'IzGE}B√?[<ï8Ö4/0B+Ë%Ç !$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!“ !L&B+ÿ/Û3é7º:°=j@}ByD»EG˘G@H@H˘GG»EyD}Bj@°=º:é7Û3ÿ/B+L& !“Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@Ü=r !ä%ù)V-¡0Û3;6ï8Q:<Û<°=>>°=Û<<Q:ï8;6Û3¡0V-ù)ä% !r=Üs$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$s	õÆ !ﬂ$W(B+∞-/0ƒ1t3Ö4$5{5{5$5Ö4t3ƒ1/0∞-B+W(ﬂ$ !Æõ	`º	cr: â#L&(B+-x.ÿ/v0¡0¡0v0ÿ/x.-B+(L&â#: rcº	`»™º	õ$=·! !$Ë%(D)b*B+Ω+Ω+B+b*D)(Ë%$ !!·=$õº	™»Æ »`	sÜ@Æ“!Ç 7"$ﬂ$ä%Ë%Ë%ä%ﬂ$$7"Ç !“Æ@Üs	`»Æ ~ J,PÁù…¨räÇ ‘!#$I$I$$#‘!Ç är¨…ùÁP,J~ Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,PÀ‰…Vo#L&D) ,./0h1é2t3Û3Û3t3é2h1/0. ,D)L&#oV…‰ÀPÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á@so$(Ω+Ê.ƒ1Ö4•6ï8Ï9.;<[<[<<.;Ï9ï8•6Ö4ƒ1Ê.Ω+($os@ù˝!#£'Ω+[/é2{5L8Q:[<°=”>√?#@#@√?”>°=[<Q:L8{5é2[/Ω+£'#!˝ù…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…¨oë$D)∞-ƒ1{5‚8<g>µ@}B2DE»E*F*F»EE2D}Bµ@g><‚8{5ƒ1∞-D)ë$o¨r‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!räI$D).é2•6Q:°=µ@`ClEzG’H‹I™JKK™J‹I’HzGlE`Cµ@°=Q:•6é2.D)I$äÇ Ë%B+/0Ö4ï8[<√?}BEzG'I™J
+LòLÊLÊLòL
+L™J'IzGE}B√?[<ï8Ö4/0B+Ë%Ç ‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!#°(∞-é27.;”>BE˘G‹I
+L9MUN4OÆOÆO4OUN9M
+L‹I˘GEB”>.;7é2∞-°(#$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$I$ù)Ê.Û3L8[<#@`C*F’HKÊLUNÆO^P®P®P^PÆOUNÊLK’H*F`C#@[<L8Û3Ê.ù)I$I$ù)Ê.Û3L8[<#@`C*F’HKÊLUNÆO^P®P®P^PÆOUNÊLK’H*F`C#@[<L8Û3Ê.ù)I$$D)x.t38<√?ÎB»EàH™JòLÒM4OP^P^PP4OÒMòL™JàH»EÎB√?<8t3x.D)$#°(∞-é27.;”>BE˘G‹I
+L9MUN4OÆOÆO4OUN9M
+L‹I˘GEB”>.;7é2∞-°(#‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!Ç Ë%B+/0Ö4ï8[<√?}BEzG'I™J
+LòLÊLÊLòL
+L™J'IzGE}B√?[<ï8Ö4/0B+Ë%Ç äI$D).é2•6Q:°=µ@`ClEzG’H‹I™JKK™J‹I’HzGlE`Cµ@°=Q:•6é2.D)I$är‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!r¨oë$D)∞-ƒ1{5‚8<g>µ@}B2DE»E*F*F»EE2D}Bµ@g><‚8{5ƒ1∞-D)ë$o¨…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…ù˝!#£'Ω+[/é2{5L8Q:[<°=”>√?#@#@√?”>°=[<Q:L8{5é2[/Ω+£'#!˝ù@so$(Ω+Ê.ƒ1Ö4•6ï8Ï9.;<[<[<<.;Ï9ï8•6Ö4ƒ1Ê.Ω+($os@Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].ÁPÀ‰…Vo#L&D) ,./0h1é2t3Û3Û3t3é2h1/0. ,D)L&#oV…‰ÀP,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ~ J,PÁù…¨räÇ ‘!#$I$I$$#‘!Ç är¨…ùÁP,J~ V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· (®Û
+Tc+o7"ﬂ$)'(b*Ω+f,±,±,f,Ω+b*()'ﬂ$7"o+cTÛ
+®(˘Ö
+û˝Œ I$)'ù) ,∞-[/v01h1h11v0[/∞- ,ù))'I$Œ ˝ûÖ
+˘`	T˝dw!2%°(Ω+.v0&2Û3“4{5ÿ5ÿ5{5“4Û3&2v0.Ω+°(2%w!d˝T`	s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$s.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….ûoI$°(±,v0Û3•659®;G=”>#@µ@AAµ@#@”>G=®;59•6Û3v0±,°(I$oû∑7")'Ω+ÿ/t3•6é9[<g>j@µAÎBﬁC2D2DﬁCÎBµAj@g>[<é9•6t3ÿ/Ω+)'7"∑Ìﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$Ìr‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!r!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!Ì2%b*[/Û38®;”>µAyDìFàH‹IK
+LOLOL
+LK‹IàHìFyDµA”>®;8Û3[/b*2%ÌŒ L&Ω+v0“4‚8§<#@ÎBlE˘GIKOLÊL9M9MÊLOLKI˘GlEÎB#@§<‚8“4v0Ω+L&Œ w!)'f,1{5é9G=µ@ﬁC*FàH@J
+LÊLíMÒMÒMíMÊL
+L@JàH*FﬁCµ@G=é9{51f,)'w!‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!‘!£'±,h1ÿ5Ï9°=A2DìF’H™JOL9MÒMUNUNÒM9MOL™J’HìF2DA°=Ï9ÿ5h1±,£'‘!w!)'f,1{5é9G=µ@ﬁC*FàH@J
+LÊLíMÒMÒMíMÊL
+L@JàH*FﬁCµ@G=é9{51f,)'w!Œ L&Ω+v0“4‚8§<#@ÎBlE˘GIKOLÊL9M9MÊLOLKI˘GlEÎB#@§<‚8“4v0Ω+L&Œ Ì2%b*[/Û38®;”>µAyDìFàH‹IK
+LOLOL
+LK‹IàHìFyDµA”>®;8Û3[/b*2%Ì!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!r‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!rÌﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$Ì∑7")'Ω+ÿ/t3•6é9[<g>j@µAÎBﬁC2D2DﬁCÎBµAj@g>[<é9•6t3ÿ/Ω+)'7"∑ûoI$°(±,v0Û3•659®;G=”>#@µ@AAµ@#@”>G=®;59•6Û3v0±,°(I$oû.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$s`	T˝dw!2%°(Ω+.v0&2Û3“4{5ÿ5ÿ5{5“4Û3&2v0.Ω+°(2%w!d˝T`	˘Ö
+û˝Œ I$)'ù) ,∞-[/v01h1h11v0[/∞- ,ù))'I$Œ ˝ûÖ
+˘(®Û
+Tc+o7"ﬂ$)'(b*Ω+f,±,±,f,Ω+b*()'ﬂ$7"o+cTÛ
+®(· M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V 7 è `,‹Û
+õ‰Ï∑¨“!˘oo˘!“¨∑Ï‰õÛ
+‹,`è 7 è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè `úoÜôRæÌ7"ë$L&((ù)¸)¸)ù)((L&ë$7"ÌæRôÜoú`,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹Û
+éôs˘#∑&¸)-ÿ/ƒ1Û3$5;67é7é77;6$5Û3ƒ1ÿ/-¸)∑&#˘sôéÛ
+õTR!†"∑&b*∞-¡0t3{5é7‚8Ï9º:.;.;º:Ï9‚8é7{5t3¡0∞-b*∑&†"!RTõ‰∑æw!Ë%¸)∞-1=4•6‚8º:[<G=>g>g>>G=[<º:‚8•6=41∞-¸)Ë%w!æ∑‰ÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏ∑7")'Ω+ÿ/t3•6é9[<g>j@µAÎBﬁC2D2DﬁCÎBµAj@g>[<é9•6t3ÿ/Ω+)'7"∑¨oë$D)∞-ƒ1{5‚8<g>µ@}B2DE»E*F*F»EE2D}Bµ@g><‚8{5ƒ1∞-D)ë$o¨“ !L&B+ÿ/Û3é7º:°=j@}ByD»EG˘G@H@H˘GG»EyD}Bj@°=º:é7Û3ÿ/B+L& !“†"(±,1$5‚8[<G?µA2D»EzGàH'III'IàHzG»E2DµAG?[<‚8$51±,(†"!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!˘ë$ù)x.˛27º:>AﬁC»E˘G'I@JKîKîKK@J'I˘G»EﬁCA>º:7˛2x.ù)ë$˘oﬂ$¸)Ê.t3é7.;g>ZA2D*F@HI™JîK
+L
+LîK™JI@H*F2DZAg>.;é7t3Ê.¸)ﬂ$ooﬂ$¸)Ê.t3é7.;g>ZA2D*F@HI™JîK
+L
+LîK™JI@H*F2DZAg>.;é7t3Ê.¸)ﬂ$o˘ë$ù)x.˛27º:>AﬁC»E˘G'I@JKîKîKK@J'I˘G»EﬁCA>º:7˛2x.ù)ë$˘!$(∞-&2;6Ï9G=j@ÎBEGàHI@J™J™J@JIàHGEÎBj@G=Ï9;6&2∞-($!†"(±,1$5‚8[<G?µA2D»EzGàH'III'IàHzG»E2DµAG?[<‚8$51±,(†"“ !L&B+ÿ/Û3é7º:°=j@}ByD»EG˘G@H@H˘GG»EyD}Bj@°=º:é7Û3ÿ/B+L& !“¨oë$D)∞-ƒ1{5‚8<g>µ@}B2DE»E*F*F»EE2D}Bµ@g><‚8{5ƒ1∞-D)ë$o¨∑7")'Ω+ÿ/t3•6é9[<g>j@µAÎBﬁC2D2DﬁCÎBµAj@g>[<é9•6t3ÿ/Ω+)'7"∑ÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏ‰∑æw!Ë%¸)∞-1=4•6‚8º:[<G=>g>g>>G=[<º:‚8•6=41∞-¸)Ë%w!æ∑‰õTR!†"∑&b*∞-¡0t3{5é7‚8Ï9º:.;.;º:Ï9‚8é7{5t3¡0∞-b*∑&†"!RTõÛ
+éôs˘#∑&¸)-ÿ/ƒ1Û3$5;67é7é77;6$5Û3ƒ1ÿ/-¸)∑&#˘sôéÛ
+‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,`úoÜôRæÌ7"ë$L&((ù)¸)¸)ù)((L&ë$7"ÌæRôÜoú`è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè 7 è `,‹Û
+õ‰Ï∑¨“!˘oo˘!“¨∑Ï‰õÛ
+‹,`è 7 ! V ” Ê(Á‰û…ÆV,rr,VÆ…û‰Á(Ê” V ! V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V ” (N
+õ≤]¨æow!â#ﬂ$Ë%∑&)')'∑&Ë%ﬂ$â#w!oæ¨]≤õ
+N(” Ê˘
+ù∑Väw!I$L&W(ù)Œ*Ω+ , ,Ω+Œ*ù)W(L&I$w!äV∑ù
+˘Ê`	õù+Ì#Ë%°(Œ*±,.[//0v0v0/0[/.±,Œ*°(Ë%#Ì,ùõ`	(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Áû¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨û‰∑æw!Ë%¸)∞-1=4•6‚8º:[<G=>g>g>>G=[<º:‚8•6=41∞-¸)Ë%w!æ∑‰ûoI$°(±,v0Û3•659®;G=”>#@µ@AAµ@#@”>G=®;59•6Û3v0±,°(I$oû…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!ÆÌﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$ÌVŒ Ë%Œ*[/t37Q:G=#@B2DlEìFzG˘G˘GzGìFlE2DB#@G=Q:7t3[/Œ*Ë%Œ V,w!∑&Ω+/0=48.;>µ@ÎB≈D*FzG@HàHàH@HzG*F≈DÎBµ@>.;8=4/0Ω+∑&w!,r‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!rr‘!)' ,v0Ö4L8®;g>A`CEìF˘GàH’H’HàH˘GìFE`CAg>®;L8Ö4v0 ,)'‘!r,w!∑&Ω+/0=48.;>µ@ÎB≈D*FzG@HàHàH@HzG*F≈DÎBµ@>.;8=4/0Ω+∑&w!,VŒ Ë%Œ*[/t37Q:G=#@B2DlEìFzG˘G˘GzGìFlE2DB#@G=Q:7t3[/Œ*Ë%Œ VÌﬂ$ù).&2ÿ559[<”>AÎByDlE*FìFìF*FlEyDÎBA”>[<59ÿ5&2.ù)ﬂ$ÌÆ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…ûoI$°(±,v0Û3•659®;G=”>#@µ@AAµ@#@”>G=®;59•6Û3v0±,°(I$oû‰∑æw!Ë%¸)∞-1=4•6‚8º:[<G=>g>g>>G=[<º:‚8•6=41∞-¸)Ë%w!æ∑‰û¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨ûÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á(s≤∑,: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: ,∑≤s(`	õù+Ì#Ë%°(Œ*±,.[//0v0v0/0[/.±,Œ*°(Ë%#Ì,ùõ`	Ê˘
+ù∑Väw!I$L&W(ù)Œ*Ω+ , ,Ω+Œ*ù)W(L&I$w!äV∑ù
+˘Ê” (N
+õ≤]¨æow!â#ﬂ$Ë%∑&)')'∑&Ë%ﬂ$â#w!oæ¨]≤õ
+N(” V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V ! V ” Ê(Á‰û…ÆV,rr,VÆ…û‰Á(Ê” V !  0 v M™oÁõ.ù@…Æ˝˝Æ…@ù.õÁo™Mv 0  0 ~ 6 
+œ.T…˝·rd!ää!dr·˝…T.œ
+ 6~ 0 v 6˙‹jÉ$]R+!: w!†"â#$$â#†"w!: !+R]$Éj‹˙6v  ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM™
+ÉTÆæÇ $∑&D)Ω+V-Ê./0¡011¡0/0Ê.V-Ω+D)∑&$Ç æÆTÉ
+™oœ$rÇ I$£'b*-[/1é2Û3Ö4“4“4Ö4Û3é21[/-b*£'I$Ç r$œoÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].ÁõTR!†"∑&b*∞-¡0t3{5é7‚8Ï9º:.;.;º:Ï9‚8é7{5t3¡0∞-b*∑&†"!RTõ.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….ù˝!#£'Ω+[/é2{5L8Q:[<°=”>√?#@#@√?”>°=[<Q:L8{5é2[/Ω+£'#!˝ù@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…d†"£' ,/0Û37Ï9§<”>µ@B`C2DyDyD2D`CBµ@”>§<Ï97Û3/0 ,£'†"dÆ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æ˝ä$°(-1“4L8.;°=#@µA`CyDElElEEyD`CµA#@°=.;L8“41-°($ä˝˝ä$°(-1“4L8.;°=#@µA`CyDElElEEyD`CµA#@°=.;L8“41-°($ä˝Æ!â#W(±,¡0Ö48º:G=√?ZAÎB2D≈DEE≈D2DÎBZA√?G=º:8Ö4¡0±,W(â#!Æd†"£' ,/0Û37Ï9§<”>µ@B`C2DyDyD2D`CBµ@”>§<Ï97Û3/0 ,£'†"d…rw!L&Œ*Ê.é2ÿ5‚8®;°=√?ABÎB`C`CÎBBA√?°=®;‚8ÿ5é2Ê.Œ*L&w!r…@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@ù˝!#£'Ω+[/é2{5L8Q:[<°=”>√?#@#@√?”>°=[<Q:L8{5é2[/Ω+£'#!˝ù.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….õTR!†"∑&b*∞-¡0t3{5é7‚8Ï9º:.;.;º:Ï9‚8é7{5t3¡0∞-b*∑&†"!RTõÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Áoœ$rÇ I$£'b*-[/1é2Û3Ö4“4“4Ö4Û3é21[/-b*£'I$Ç r$œo™
+ÉTÆæÇ $∑&D)Ω+V-Ê./0¡011¡0/0Ê.V-Ω+D)∑&$Ç æÆTÉ
+™MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ v 6˙‹jÉ$]R+!: w!†"â#$$â#†"w!: !+R]$Éj‹˙6v 0 ~ 6 
+œ.T…˝·rd!ää!dr·˝…T.œ
+ 6~ 0  0 v M™oÁõ.ù@…Æ˝˝Æ…@ù.õÁo™Mv 0  
+  > è 6t™(Û
+sÜ$TÏ@@ÏT$ÜsÛ
+(™t6è >  
+  B £ x,o
+sé$@=Æ¨s··s¨Æ=@$és
+o,x£ B  > £ ëúÃÁÉ≤ôcsr¿˘Ì: : Ì˘¿rscô≤ÉÁÃúë£ > è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè 6,Ã~€ÏÆ,˘w!$ä%)'W((D)D)(W()'ä%$w!˘,ÆÏ€~Ã,6toÁéÏ˝æ: #ä%(ù)B+f,-V-V--f,B+ù)(ä%#: æ˝ÏéÁot™
+ÉTÆæÇ $∑&D)Ω+V-Ê./0¡011¡0/0Ê.V-Ω+D)∑&$Ç æÆTÉ
+™(s≤∑,: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: ,∑≤s(Û
+éôs˘#∑&¸)-ÿ/ƒ1Û3$5;67é7é77;6$5Û3ƒ1ÿ/-¸)∑&#˘sôéÛ
+s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$s@so$(Ω+Ê.ƒ1Ö4•6ï8Ï9.;<[<[<<.;Ï9ï8•6Ö4ƒ1Ê.Ω+($os@Ü=r !ä%ù)V-¡0Û3;6ï8Q:<Û<°=>>°=Û<<Q:ï8;6Û3¡0V-ù)ä% !r=Ü$Æ¿†")'B+Ê.&2$58Ï9<G=g>G?√?√?G?g>G=<Ï98$5&2Ê.B+)'†"¿Æ$T¨˘$W(f,/0t3;6‚8.;Û<g>√?j@µ@µ@j@√?g>Û<.;‚8;6t3/0f,W($˘¨TÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏ@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@@·: ﬂ$D)V-1Ö4é7Ï9[<>√?µ@ZAµAµAZAµ@√?>[<Ï9é7Ö41V-D)ﬂ$: ·@ÏsÌë$(-¡0=47é9<°=G?j@AZAZAAj@G?°=<é97=4¡0-(ë$ÌsÏT¨˘$W(f,/0t3;6‚8.;Û<g>√?j@µ@µ@j@√?g>Û<.;‚8;6t3/0f,W($˘¨T$Æ¿†")'B+Ê.&2$58Ï9<G=g>G?√?√?G?g>G=<Ï98$5&2Ê.B+)'†"¿Æ$Ü=r !ä%ù)V-¡0Û3;6ï8Q:<Û<°=>>°=Û<<Q:ï8;6Û3¡0V-ù)ä% !r=Ü@so$(Ω+Ê.ƒ1Ö4•6ï8Ï9.;<[<[<<.;Ï9ï8•6Ö4ƒ1Ê.Ω+($os@s$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$sÛ
+éôs˘#∑&¸)-ÿ/ƒ1Û3$5;67é7é77;6$5Û3ƒ1ÿ/-¸)∑&#˘sôéÛ
+(s≤∑,: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: ,∑≤s(™
+ÉTÆæÇ $∑&D)Ω+V-Ê./0¡011¡0/0Ê.V-Ω+D)∑&$Ç æÆTÉ
+™toÁéÏ˝æ: #ä%(ù)B+f,-V-V--f,B+ù)(ä%#: æ˝ÏéÁot6,Ã~€ÏÆ,˘w!$ä%)'W((D)D)(W()'ä%$w!˘,ÆÏ€~Ã,6è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè > £ ëúÃÁÉ≤ôcsr¿˘Ì: : Ì˘¿rscô≤ÉÁÃúë£ >  B £ x,o
+sé$@=Æ¨s··s¨Æ=@$és
+o,x£ B  
+  > è 6t™(Û
+sÜ$TÏ@@ÏT$ÜsÛ
+(™t6è >  
+    G ô 6M‹`	ÁsE€..€EsÁ`	‹M6ô G     ! P π ë,`	~.$ûô]……]ôû$.~`	,ëπ P !   P ∆ »ŸÃjõÜT]c¨·“++“·¨c]TÜõjÃŸ»∆ P  G π »o~Eù]˝VäÌÇ Œ Œ Ç ÌäV˝]ùE~o»π G ô ëŸoÀ€û·dÌw!#I$ﬂ$2%2%ﬂ$I$#w!Ìd·û€ÀoŸëô 6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘+ÆÏ€~Ã,6MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM`	õù+Ì#Ë%°(Œ*±,.[//0v0v0/0[/.±,Œ*°(Ë%#Ì+ùõ`	‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹`	T˝dw!2%°(Ω+.v0&2Û3“4{5ÿ5ÿ5{5“4Û3&2v0.Ω+°(2%w!d˝T`	Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Ás$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$sû¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨ûEô·ÌI$W( ,[/&2“47‚8Q:®;[<§<§<[<®;Q:‚87“4&2[/ ,W(I$Ì·ôE€]“Ç ﬂ$(±,/0˛2{58é9.;[<Û<G=G=Û<[<.;é98{5˛2/0±,(ﬂ$Ç “]€.…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +…..…+Œ 2%D)-v0t3ÿ5L8Ï9®;§<G=°=°=G=§<®;Ï9L8ÿ5t3v0-D)2%Œ +….€]“Ç ﬂ$(±,/0˛2{58é9.;[<Û<G=G=Û<[<.;é98{5˛2/0±,(ﬂ$Ç “]€Eô·ÌI$W( ,[/&2“47‚8Q:®;[<§<§<[<®;Q:‚87“4&2[/ ,W(I$Ì·ôEû¨ä#)'Œ*.1Û3ÿ5859Q:.;®;®;.;Q:598ÿ5Û31.Œ*)'#ä¨ûs$cw!ä%D)±,ÿ/&2Ö4;68‚8é9Ï9Ï9é9‚88;6Ö4&2ÿ/±,D)ä%w!c$sÁ.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á`	T˝dw!2%°(Ω+.v0&2Û3“4{5ÿ5ÿ5{5“4Û3&2v0.Ω+°(2%w!d˝T`	‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹`	õù+Ì#Ë%°(Œ*±,.[//0v0v0/0[/.±,Œ*°(Ë%#Ì,ùõ`	MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘,ÆÏ€~Ã,6ô ëŸoÀ€û·dÌw!#I$ﬂ$2%2%ﬂ$I$#w!Ìd·û€ÀoŸëô G π »o~Eù]˝VäÌÇ Œ Œ Ç ÌäV˝]ùE~o»π G  P ∆ »ŸÃjõÜT]c¨·“++“·¨c]TÜõjÃŸ»∆ P   ! P π ë,`	~.$ûô]……]ôû$.~`	,ëπ P !     G ô 6M‹`	ÁsE€..€EsÁ`	‹M6ô G       ! G è Ê,˘P	Ö
+Á~ÀÀ~ÁÖ
+	P˘,Êè G !      % V π x ˘(Ö
+ÀõE.‰HH‰.EõÀÖ
+(˘ xπ V %    % [ ” »ú‹
+‰@]=∑∑=]@‰
+‹ú»” [ %  ! V ” Ê(Á‰û…ÆV+rr+VÆ…û‰Á(Ê” V ! G π »o~Eù]˝VäÌÇ Œ Œ Ç ÌäV˝]ùE~o»π G è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè  ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ Ê˘
+ù∑Väw!I$L&W(ù)Œ*Ω+ , ,Ω+Œ*ù)W(L&I$w!äV∑ù
+˘Ê,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,˘Ö
+û˝Œ I$)'ù) ,∞-[/v01h1h11v0[/∞- ,ù))'I$Œ ˝ûÖ
+˘PÀ‰…Vo#L&D) ,./0h1é2t3Û3Û3t3é2h1/0. ,D)L&#oV…‰ÀP	õÆ !ﬂ$W(B+∞-/0ƒ1t3Ö4$5{5{5$5Ö4t3ƒ1/0∞-B+W(ﬂ$ !Æõ	Ö
+E@ä†"L&ù)±,[/h1t3“4ÿ5•677•6ÿ5“4t3h1[/±,ù)L&†"ä@EÖ
+Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].Á~‰=+Ç ë$W(Ω+x.1t3$5•68ï8‚8‚8ï88•6$5t31x.Ω+W(ë$Ç ,=‰~ÀH∑rŒ ﬂ$°( ,Ê.h1Û3{57L8‚85959‚8L87{5Û3h1Ê. ,°(ﬂ$Œ r∑HÀÀH∑rŒ ﬂ$°( ,Ê.h1Û3{57L8‚85959‚8L87{5Û3h1Ê. ,°(ﬂ$Œ r∑HÀ~‰=+Ç ë$W(Ω+x.1t3$5•68ï8‚8‚8ï88•6$5t31x.Ω+W(ë$Ç ,=‰~Á.]VÌ$£'Œ*∞-v0é2Ö4ÿ578L8L887ÿ5Ö4é2v0∞-Œ*£'$ÌV].ÁÖ
+E@ä†"L&ù)±,[/h1t3“4ÿ5•677•6ÿ5“4t3h1[/±,ù)L&†"ä@EÖ
+	õÆ !ﬂ$W(B+∞-/0ƒ1t3Ö4$5{5{5$5Ö4t3ƒ1/0∞-B+W(ﬂ$ !Æõ	PÀ‰…Vo#L&D) ,./0h1é2t3Û3Û3t3é2h1/0. ,D)L&#oV…‰ÀP˘Ö
+û˝Œ I$)'ù) ,∞-[/v01h1h11v0[/∞- ,ù))'I$Œ ˝ûÖ
+˘,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,Ê˘
+ù∑Väw!I$L&W(ù)Œ*Ω+ , ,Ω+Œ*ù)W(L&I$w!äV∑ù
+˘Ê ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè G π »o~Eù]˝VäÌÇ Œ Œ Ç ÌäV˝]ùE~o»π G ! V ” Ê(Á‰û…ÆV,rr,VÆ…û‰Á(Ê” V !  % [ ” »ú‹
+‰@]=∑∑=]@‰
+‹ú»” [ %    % V π x ˘(Ö
+ÀõE.‰HH‰.EõÀÖ
+(˘ xπ V %      ! G è Ê,˘P	Ö
+Á~ÀÀ~ÁÖ
+	P˘,Êè G !         > v ” `(,`®‹Ã((Ã‹®`,(`” v >         % P £ 6(ú®(º	j~ss~jº	(®ú(6£ P %      ( [ ∆ ë˙NoÛ
+éÜH≤≤HÜéÛ
+oN˙ë∆ [ (    % [ ” »ú‹
+‰@]=∑∑=]@‰
+‹ú»” [ %   P ∆ »ŸÃjõÜT]c¨·“++“·¨c]TÜõjÃŸ»∆ P  > £ ëúÃÁÉ≤ôcsr¿˘Ì: : Ì˘¿rscô≤ÉÁÃúë£ > v 6˙‹jÉ$]R+!: w!†"â#$$â#†"w!: !+R]$Éj‹˙6v ” (N
+õ≤]¨æow!â#ﬂ$Ë%∑&)')'∑&Ë%ﬂ$â#w!oæ¨]≤õ
+N(” `úoÜôRæÌ7"ë$L&((ù)¸)¸)ù)((L&ë$7"ÌæRôÜoú`(®Û
+Tc+o7"ﬂ$)'(b*Ω+f,±,±,f,Ω+b*()'ﬂ$7"o+cTÛ
+®(,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,`º	cr: â#L&(B+-x.ÿ/v0¡0¡0v0ÿ/x.-B+(L&â#: rcº	`®jé@¨¿w!ﬂ$(b*±,x./01ƒ1&2&2ƒ11/0x.±,b*(ﬂ$w!¿¨@éj®‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹ÃH=“Ìâ#∑&ù)f,x.v0ƒ1˛2Û3=4=4Û3˛2ƒ1v0x.f,ù)∑&â#Ì“=HÃ(s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s((s≤∑+: $)'¸)±,Ê.¡0&2t3=4Ö4Ö4=4t3&2¡0Ê.±,¸))'$: +∑≤s(ÃH=“Ìâ#∑&ù)f,x.v0ƒ1˛2Û3=4=4Û3˛2ƒ1v0x.f,ù)∑&â#Ì“=HÃ‹~Ü]·˘†"Ë%(Ω+∞-ÿ/1&2˛2t3t3˛2&21ÿ/∞-Ω+(Ë%†"˘·]Ü~‹®jé@¨¿w!ﬂ$(b*±,x./01ƒ1&2&2ƒ11/0x.±,b*(ﬂ$w!¿¨@éj®`º	cr: â#L&(B+-x.ÿ/v0¡0¡0v0ÿ/x.-B+(L&â#: rcº	`,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,(®Û
+Tc+o7"ﬂ$)'(b*Ω+f,±,±,f,Ω+b*()'ﬂ$7"o+cTÛ
+®(`úoÜôRæÌ7"ë$L&((ù)¸)¸)ù)((L&ë$7"ÌæRôÜoú`” (N
+õ≤]¨æow!â#ﬂ$Ë%∑&)')'∑&Ë%ﬂ$â#w!oæ¨]≤õ
+N(” v 6˙‹jÉ$]R+!: w!†"â#$$â#†"w!: !+R]$Éj‹˙6v > £ ëúÃÁÉ≤ôcsr¿˘Ì: : Ì˘¿rscô≤ÉÁÃúë£ >  P ∆ »ŸÃjõÜT]c¨·“++“·¨c]TÜõjÃŸ»∆ P   % [ ” »ú‹
+‰@]=∑∑=]@‰
+‹ú»” [ %    ( [ ∆ ë˙NoÛ
+éÜH≤≤HÜéÛ
+oN˙ë∆ [ (      % P £ 6(ú®(º	j~ss~jº	(®ú(6£ P %         > v ” `(,`®‹Ã((Ã‹®`,(`” v >             0 V è · J»M ,bb, M»J· è V 0            ! B ~ · xMb™P(oo(P™bMx· ~ B !        % P £ 6(ú®(º	j~ss~jº	(®ú(6£ P %      % V π x ˘(Ö
+ÀõE.‰HH‰.EõÀÖ
+(˘ xπ V %    ! P π ë,`	~.$ûô]……]ôû$.~`	,ëπ P !   B £ x,o
+sé$@=Æ¨s··s¨Æ=@$és
+o,x£ B  0 ~ 6 
+œ.T…˝·rd!ää!dr·˝…T.œ
+ 6~ 0 V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ»™º	õ$=·! !$Ë%(D)b*B+Ω+Ω+B+b*D)(Ë%$ !!·=$õº	™»MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM P~.ô¨dŒ $L&°(b* ,-∞-..∞-- ,b*°(L&$Œ d¨ô.~P ,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(,bosH…·ä‘!ﬂ$£'ù)Ω+-.Ê.[/[/Ê..-Ω+ù)£'ﬂ$‘!ä·…HsobbosH…·ä‘!ﬂ$£'ù)Ω+-.Ê.[/[/Ê..-Ω+ù)£'ﬂ$‘!ä·…Hsob,(‰]s!w!ë$)'D)B+±,∞-x.Ê.Ê.x.∞-±,B+D))'ë$w!!s]‰(, P~.ô¨dŒ $L&°(b* ,-∞-..∞-- ,b*°(L&$Œ d¨ô.~P MjEûÆrÌ†"2%£'D)Œ* ,±,--±, ,Œ*D)£'2%†"ÌrÆûEjM»™º	õ$=·! !$Ë%(D)b*B+Ω+Ω+B+b*D)(Ë%$ !!·=$õº	™»Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ· M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· è xú(~éT∑so !†"$ë$ﬂ$ﬂ$ë$$†" !os∑Té~(úxè V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V 0 ~ 6 
+œ.T…˝·rd!ää!dr·˝…T.œ
+ 6~ 0  B £ x,o
+sé$@=Æ¨s··s¨Æ=@$és
+o,x£ B   ! P π ë,`	~.$ûô]……]ôû$.~`	,ëπ P !    % V π x ˘(Ö
+ÀõE.‰HH‰.EõÀÖ
+(˘ xπ V %      % P £ 6(ú®(º	j~ss~jº	(®ú(6£ P %        ! B ~ · xMb™P(oo(P™bMx· ~ B !            0 V è · J»M ,bb, M»J· è V 0               
+  ! 7 V ~ Æ · 6JJ6· Æ ~ V 7 !  
+               0 V è · J»M ,bb, M»J· è V 0             > v ” `(,`®‹Ã((Ã‹®`,(`” v >         ! G è Ê,˘P	Ö
+Á~ÀÀ~ÁÖ
+	P˘,Êè G !       G ô 6M‹`	ÁsE€..€EsÁ`	‹M6ô G    
+  > è 6t™(Û
+sÜ$TÏ@@ÏT$ÜsÛ
+(™t6è >  
+  0 v M™oÁõ.ù@…Æ˝˝Æ…@ù.õÁo™Mv 0  ! V ” Ê(Á‰û…ÆV+rr+VÆ…û‰Á(Ê” V ! 7 è `,‹Û
+õ‰Ï∑¨“!˘oo˘!“¨∑Ï‰õÛ
+‹,`è 7 V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V ~ J,PÁù…¨räÇ ‘!#$I$I$$#‘!Ç är¨…ùÁP,J~ Æ »`	sÜ@Æ“!Ç 7"$ﬂ$ä%Ë%Ë%ä%ﬂ$$7"Ç !“Æ@Üs	`»Æ · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M·  ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ 6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘+ÆÏ€~Ã,6Jb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJJb(À.@˝ro‘!I$Ë%£'°(D)ù)ù)D)°(£'Ë%I$‘!or˝@.À(bJ6,Ã~€ÏÆ+˘w!$ä%)'W((D)D)(W()'ä%$w!˘+ÆÏ€~Ã,6 ‹ÁETV!Œ #ﬂ$L&£'W(°(°(W(£'L&ﬂ$#Œ !VTEÁ‹ · M®Ö
+$…Ì‘!$2%L&)'£'£')'L&2%$‘!Ì…$Ö
+®M· Æ »`	sÜ@Æ“!Ç 7"$ﬂ$ä%Ë%Ë%ä%ﬂ$$7"Ç !“Æ@Üs	`»Æ ~ J,PÁù…¨räÇ ‘!#$I$I$$#‘!Ç är¨…ùÁP,J~ V · (˘`	s.û∑r!ÌŒ w!‘!‘!w!Œ Ì!r∑û.s`	˘(· V 7 è `,‹Û
+õ‰Ï∑¨“!˘oo˘!“¨∑Ï‰õÛ
+‹,`è 7 ! V ” Ê(Á‰û…ÆV+rr+VÆ…û‰Á(Ê” V !  0 v M™oÁõ.ù@…Æ˝˝Æ…@ù.õÁo™Mv 0  
+  > è 6t™(Û
+sÜ$TÏ@@ÏT$ÜsÛ
+(™t6è >  
+    G ô 6M‹`	ÁsE€..€EsÁ`	‹M6ô G       ! G è Ê,˘P	Ö
+Á~ÀÀ~ÁÖ
+	P˘,Êè G !         > v ” `(,`®‹Ã((Ã‹®`,(`” v >             0 V è · J»M ,bb, M»J· è V 0               
+  ! 7 V ~ Æ · 6JJ6· Æ ~ V 7 !  
+        

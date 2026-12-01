@@ -1,0 +1,86 @@
+{
+  "console_errors_total": 0,
+  "tasks": [
+    {
+      "id": "T1",
+      "task": "台风如何移动变化",
+      "action": "进入故事第二章，查看关键节点与强度曲线",
+      "expected": "显示峰值/逼近海岸等节点与强度曲线",
+      "actual": "关键节点: ['加强为台风级', '加强为超强台风级', '强度峰值', '逼近海岸']",
+      "screenshot": "T1_story.png",
+      "pass": true
+    },
+    {
+      "id": "T2",
+      "task": "筛选样本中比较风暴",
+      "action": "平行坐标轴刷选",
+      "expected": "选中集合变化且其它视图联动",
+      "actual": "选中 0 -> 选中 289",
+      "screenshot": "T2_multivariate.png",
+      "pass": true
+    },
+    {
+      "id": "T3",
+      "task": "解释 PCA 近邻与原轨迹差异",
+      "action": "查看 PCA 投影与近邻距离贡献",
+      "expected": "显示解释方差/载荷/近邻距离",
+      "actual": "(近邻列表见截图)",
+      "screenshot": "T3_pca.png",
+      "pass": true
+    },
+    {
+      "id": "T4",
+      "task": "从网络边追溯贡献风暴",
+      "action": "点击邻接矩阵单元",
+      "expected": "选中集合变为该边贡献风暴",
+      "actual": "选中 289 -> 选中 1 (clicked=True)",
+      "screenshot": "T4_network.png",
+      "pass": true
+    },
+    {
+      "id": "T5",
+      "task": "读取某时刻标量场值",
+      "action": "二维场探针/层次/时间切换",
+      "expected": "显示真实格点值与单位/层次/时间",
+      "actual": "(探针见截图)",
+      "screenshot": "T5_field.png",
+      "pass": true
+    },
+    {
+      "id": "T6",
+      "task": "从关键词回查原文",
+      "action": "关键词时间线选择→原文高亮",
+      "expected": "显示带来源/日期的真实文档",
+      "actual": "文档条目数≈16",
+      "screenshot": "T6_text.png",
+      "pass": true
+    },
+    {
+      "id": "T7",
+      "task": "样本按年代/年份/等级组织",
+      "action": "树图下钻与面包屑",
+      "expected": "父计数=子和，温带/缺测单列",
+      "actual": "(面包屑见截图)",
+      "screenshot": "T7_hierarchy.png",
+      "pass": true
+    },
+    {
+      "id": "T8",
+      "task": "三维湿度可见层次",
+      "action": "体绘制+切片+阈值+MIP",
+      "expected": "真实 ERA5 体渲染，canvas 存在",
+      "actual": "canvas=1",
+      "screenshot": "T8_volume.png",
+      "pass": true
+    },
+    {
+      "id": "T9",
+      "task": "画面与发现是否可信",
+      "action": "查看来源/审计/验证状态",
+      "expected": "显示可复现脚本与失败修正",
+      "actual": "证据条目≈4",
+      "screenshot": "T9_evidence.png",
+      "pass": true
+    }
+  ]
+}

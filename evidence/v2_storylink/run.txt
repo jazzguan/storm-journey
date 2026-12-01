@@ -1,0 +1,5 @@
+story link label: 在三维湿度场中查看利奇马
+active atlas tab: M7
+三维湿度
+console errors: 0
+OK -> D:\Project\storm-journey\evidence\v2_storylink

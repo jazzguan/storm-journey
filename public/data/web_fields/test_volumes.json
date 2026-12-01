@@ -1,0 +1,1 @@
+{"purpose": "M7 ray-marching algorithm test ONLY (synthetic, NOT real data)", "shape": [32, 32, 32], "dtype": "float16", "volumes": [{"name": "constant50", "offset": 0}, {"name": "linearZ", "offset": 65536}, {"name": "gaussianBlob", "offset": 131072}]}

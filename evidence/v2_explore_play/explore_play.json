@@ -1,0 +1,20 @@
+{
+  "samples_every_300ms": [
+    1.31,
+    1.83,
+    1.83,
+    3.69,
+    5.5,
+    5.5,
+    7.28,
+    9.11
+  ],
+  "monotonic_nondecreasing": true,
+  "total_growth": 9.11,
+  "advances": true,
+  "reached_end": false,
+  "progress_end": 37.86,
+  "restart_from_begin": true,
+  "progress_after_restart": 0.0,
+  "console_errors": []
+}

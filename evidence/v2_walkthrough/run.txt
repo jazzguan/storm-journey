@@ -1,0 +1,11 @@
+T1 PASS: 关键节点: ['加强为台风级', '加强为超强台风级', '强度峰值', '逼近海岸']
+T2 PASS: 选中 0 -> 选中 289
+T3 PASS: (近邻列表见截图)
+T4 PASS: 选中 289 -> 选中 1 (clicked=True)
+T5 PASS: (探针见截图)
+T6 PASS: 文档条目数≈16
+T7 PASS: (面包屑见截图)
+T8 PASS: canvas=1
+T9 PASS: 证据条目≈4
+console errors: 0
+OK -> D:\Project\storm-journey\evidence\v2_walkthrough

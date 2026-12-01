@@ -1,0 +1,103 @@
+{
+  "background": "#04080f",
+  "panel": "#0b1828",
+  "text_contrast": {
+    "text-1": {
+      "vs_bg": 17.58,
+      "vs_panel": 15.65
+    },
+    "text-2": {
+      "vs_bg": 10.59,
+      "vs_panel": 9.43
+    },
+    "text-3": {
+      "vs_bg": 6.29,
+      "vs_panel": 5.6
+    }
+  },
+  "category_contrast": {
+    "热带低压": {
+      "hex": "#6f93b8",
+      "contrast_vs_bg": 6.25,
+      "oklch_L": 0.651
+    },
+    "热带风暴": {
+      "hex": "#4fc0c9",
+      "contrast_vs_bg": 9.28,
+      "oklch_L": 0.747
+    },
+    "强热带风暴": {
+      "hex": "#e9d26a",
+      "contrast_vs_bg": 13.27,
+      "oklch_L": 0.862
+    },
+    "台风": {
+      "hex": "#f3a23e",
+      "contrast_vs_bg": 9.6,
+      "oklch_L": 0.776
+    },
+    "强台风": {
+      "hex": "#f0713d",
+      "contrast_vs_bg": 6.82,
+      "oklch_L": 0.692
+    },
+    "超强台风": {
+      "hex": "#e8414f",
+      "contrast_vs_bg": 5.06,
+      "oklch_L": 0.624
+    },
+    "温带气旋": {
+      "hex": "#9fb0c2",
+      "contrast_vs_bg": 9.04,
+      "oklch_L": 0.75
+    },
+    "缺测": {
+      "hex": "#4a5f78",
+      "contrast_vs_bg": 3.06,
+      "oklch_L": 0.478
+    }
+  },
+  "ramp_lightness": {
+    "WIND": {
+      "L": [
+        0.142,
+        0.252,
+        0.374,
+        0.484,
+        0.596,
+        0.714,
+        0.84,
+        0.978
+      ],
+      "monotonic_increasing": true,
+      "min_contrast_vs_bg": 1.01
+    },
+    "RH": {
+      "L": [
+        0.245,
+        0.435,
+        0.56,
+        0.586,
+        0.573,
+        0.707,
+        0.909
+      ],
+      "monotonic_increasing": true,
+      "min_contrast_vs_bg": 1.23
+    },
+    "T": {
+      "L": [
+        0.252,
+        0.332,
+        0.42,
+        0.523,
+        0.636,
+        0.758,
+        0.855,
+        0.945
+      ],
+      "monotonic_increasing": true,
+      "min_contrast_vs_bg": 1.25
+    }
+  }
+}

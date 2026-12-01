@@ -1,0 +1,44 @@
+{
+  "first_screen": {
+    "domContentLoaded": 474,
+    "loadEvent": 477,
+    "storms": [
+      {
+        "name": "storms.json",
+        "ms": 75,
+        "kb": 7364
+      },
+      {
+        "name": "storms.json",
+        "ms": 163,
+        "kb": 7364
+      }
+    ],
+    "coastline": [
+      {
+        "name": "ne_50m_land.geojson",
+        "ms": 13,
+        "kb": 1598
+      },
+      {
+        "name": "ne_50m_land.geojson",
+        "ms": 15,
+        "kb": 0
+      }
+    ]
+  },
+  "field_loads": [
+    {
+      "name": "manifest.json",
+      "ms": 6,
+      "kb": 7
+    },
+    {
+      "name": "era5_20190808T00.bin",
+      "ms": 32,
+      "kb": 3123
+    }
+  ],
+  "volume_fps_swiftshader": 17,
+  "note": "帧率为 headless SwiftShader 软件渲染下限，真实 GPU 会更高；场按需加载单时次二进制。"
+}

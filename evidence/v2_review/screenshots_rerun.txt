@@ -1,0 +1,38 @@
+desktop_01_home: 1328516 bytes
+desktop_02_story_prologue: 559468 bytes
+desktop_03_story_ch1: 577493 bytes
+desktop_03_story_ch2: 516040 bytes
+desktop_03_story_ch3: 476436 bytes
+desktop_03_story_ch4: 410454 bytes
+desktop_03_story_ch5: 960326 bytes
+desktop_03_story_ch6: 533214 bytes
+desktop_04_explore: 632018 bytes
+desktop_05_explore_filtered: 507454 bytes
+筛选后计数: 150 场风暴 · 15,624 个记录点（占数据集 11.4%）
+desktop_06_explore_mangkhut: 423255 bytes
+desktop_07_explore_table: 463059 bytes
+desktop_08_compare_picker: 222907 bytes
+desktop_09_compare: 463853 bytes
+desktop_10_data_panel: 285342 bytes
+desktop_11_map_zoom: 481701 bytes
+narrow_01_home: 453713 bytes
+narrow_02_story_prologue: 382185 bytes
+narrow_03_story_ch1: 190888 bytes
+narrow_03_story_ch2: 186022 bytes
+narrow_03_story_ch3: 227271 bytes
+narrow_03_story_ch4: 214059 bytes
+narrow_03_story_ch5: 912693 bytes
+narrow_03_story_ch6: 223686 bytes
+narrow_04_explore: 680778 bytes
+narrow_05_explore_filtered: 291856 bytes
+筛选后计数: 150 场风暴 · 15,624 个记录点（占数据集 11.4%）
+narrow_06_explore_mangkhut: 261047 bytes
+narrow_07_explore_table: 349489 bytes
+narrow_08_compare_picker: 182992 bytes
+narrow_09_compare: 398678 bytes
+narrow_10_data_panel: 231187 bytes
+narrow_11_map_zoom: 388581 bytes
+mobile_01_home: 251871 bytes
+mobile_04_explore: 172935 bytes
+mobile_02_story: 197090 bytes
+ERRORS: []

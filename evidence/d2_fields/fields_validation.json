@@ -1,0 +1,45 @@
+{
+ "validatedAt": "2026-11-24T09:45:51Z",
+ "checks": [
+  {
+   "name": "RH公式自洽 q=qs→100%",
+   "ok": true,
+   "detail": [
+    100.0,
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  {
+   "name": "IFS vs 独立Magnus（暖区）RH差异中位数<2%",
+   "ok": true,
+   "detail": "median=0.036% p95=5.306% max=19.10% n=407602"
+  },
+  {
+   "name": "lat降序 lon升序 level升序",
+   "ok": true,
+   "detail": "lat 48.0→10.0, lon 108.0→140.0, level 1→1000"
+  },
+  {
+   "name": "探针回查 850hPa(29N,124E) web==src(float16)",
+   "ok": true,
+   "detail": "web=74.000 src=73.969 lat=29.0 lon=124.0 level=850"
+  },
+  {
+   "name": "地下层掩膜产生NaN",
+   "ok": true,
+   "detail": "NaN count=24140 / 730269"
+  },
+  {
+   "name": "变量范围合理",
+   "ok": true,
+   "detail": "RHmax=141.5% windmax=56.5m/s T[187,306]K"
+  },
+  {
+   "name": "生成M7合成测试体(常量/梯度/球)",
+   "ok": true,
+   "detail": "196608 bytes"
+  }
+ ]
+}

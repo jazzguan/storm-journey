@@ -1,0 +1,379 @@
+{
+ "probedAt": "2026-11-24T08:55:19Z",
+ "bucket": "gcp-public-data-arco-era5",
+ "steps": [
+  {
+   "step": "list ar/",
+   "ok": true,
+   "prefixes": [
+    "ar/1959-2022-1h-240x121_equiangular_with_poles_conservative.zarr/",
+    "ar/1959-2022-1h-360x181_equiangular_with_poles_conservative.zarr/",
+    "ar/1959-2022-6h-128x64_equiangular_conservative.zarr/",
+    "ar/1959-2022-6h-128x64_equiangular_with_poles_conservative.zarr/",
+    "ar/1959-2022-6h-1440x721.zarr/",
+    "ar/1959-2022-6h-240x121_equiangular_with_poles_conservative.zarr/",
+    "ar/1959-2022-6h-512x256_equiangular_conservative.zarr/",
+    "ar/1959-2022-6h-64x32_equiangular_conservative.zarr/",
+    "ar/1959-2022-6h-64x32_equiangular_with_poles_conservative.zarr/",
+    "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/",
+    "ar/1959-2022-full_37-6h-0p25deg-chunk-1.zarr-v2/",
+    "ar/1959-2022-full_37-6h-0p25deg_derived.zarr/",
+    "ar/1959-2022-wb13-6h-0p25deg-chunk-1.zarr-v2/",
+    "ar/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/",
+    "ar/1959-2023_01_10-full_37-1h-0p25deg-chunk-1.zarr/",
+    "ar/1959-2023_01_10-full_37-1h-1440x721.zarr/",
+    "ar/full_37-1h-0p25deg-chunk-1.zarr-v3/",
+    "ar/model-level-1h-0p25deg.zarr-v1/",
+    "ar/model-level-1h-0p25deg.zarr-v2/"
+   ]
+  },
+  {
+   "step": "variables of ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/",
+   "ok": true,
+   "variables": [
+    "10m_u_component_of_wind",
+    "10m_v_component_of_wind",
+    "2m_temperature",
+    "angle_of_sub_gridscale_orography",
+    "anisotropy_of_sub_gridscale_orography",
+    "geopotential",
+    "geopotential_at_surface",
+    "high_vegetation_cover",
+    "lake_cover",
+    "lake_depth",
+    "land_sea_mask",
+    "latitude",
+    "level",
+    "longitude",
+    "low_vegetation_cover",
+    "mean_sea_level_pressure",
+    "sea_ice_cover",
+    "sea_surface_temperature",
+    "slope_of_sub_gridscale_orography",
+    "soil_type",
+    "specific_humidity",
+    "standard_deviation_of_filtered_subgrid_orography",
+    "standard_deviation_of_orography",
+    "surface_pressure",
+    "temperature",
+    "time",
+    "toa_incident_solar_radiation",
+    "total_cloud_cover",
+    "total_column_water_vapour",
+    "total_precipitation",
+    "type_of_high_vegetation",
+    "type_of_low_vegetation",
+    "u_component_of_wind",
+    "v_component_of_wind",
+    "vertical_velocity"
+   ]
+  },
+  {
+   "step": "variables of ar/full_37-1h-0p25deg-chunk-1.zarr-v3/",
+   "ok": true,
+   "variables": [
+    "100m_u_component_of_wind",
+    "100m_v_component_of_wind",
+    "10m_u_component_of_neutral_wind",
+    "10m_u_component_of_wind",
+    "10m_v_component_of_neutral_wind",
+    "10m_v_component_of_wind",
+    "10m_wind_gust_since_previous_post_processing",
+    "2m_dewpoint_temperature",
+    "2m_temperature",
+    "air_density_over_the_oceans",
+    "angle_of_sub_gridscale_orography",
+    "anisotropy_of_sub_gridscale_orography",
+    "benjamin_feir_index",
+    "boundary_layer_dissipation",
+    "boundary_layer_height",
+    "charnock",
+    "clear_sky_direct_solar_radiation_at_surface",
+    "cloud_base_height",
+    "coefficient_of_drag_with_waves",
+    "convective_available_potential_energy",
+    "convective_inhibition",
+    "convective_precipitation",
+    "convective_rain_rate",
+    "convective_snowfall",
+    "convective_snowfall_rate_water_equivalent",
+    "downward_uv_radiation_at_the_surface",
+    "duct_base_height",
+    "eastward_gravity_wave_surface_stress",
+    "eastward_turbulent_surface_stress",
+    "evaporation",
+    "forecast_albedo",
+    "forecast_logarithm_of_surface_roughness_for_heat",
+    "forecast_surface_roughness",
+    "fraction_of_cloud_cover",
+    "free_convective_velocity_over_the_oceans",
+    "friction_velocity",
+    "geopotential",
+    "geopotential_at_surface",
+    "gravity_wave_dissipation",
+    "high_cloud_cover",
+    "high_vegetation_cover",
+    "ice_temperature_layer_1",
+    "ice_temperature_layer_2",
+    "ice_temperature_layer_3",
+    "ice_temperature_layer_4",
+    "instantaneous_10m_wind_gust",
+    "instantaneous_eastward_turbulent_surface_stress",
+    "instantaneous_large_scale_surface_precipitation_fraction",
+    "instantaneous_moisture_flux",
+    "instantaneous_northward_turbulent_surface_stress"
+   ]
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/relative_humidity/.zarray",
+   "ok": false,
+   "error": "GET https://storage.googleapis.com/gcp-public-data-arco-era5/ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/relative_humidity/.zarray failed after 5: HTTP Error 404: Not Found"
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/u_component_of_wind/.zarray",
+   "ok": true,
+   "meta": {
+    "chunks": [
+     1,
+     37,
+     721,
+     1440
+    ],
+    "compressor": {
+     "blocksize": 0,
+     "clevel": 5,
+     "cname": "lz4",
+     "id": "blosc",
+     "shuffle": 1
+    },
+    "dtype": "<f4",
+    "fill_value": "NaN",
+    "filters": null,
+    "order": "C",
+    "shape": [
+     552264,
+     37,
+     721,
+     1440
+    ],
+    "zarr_format": 2
+   }
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/v_component_of_wind/.zarray",
+   "ok": true,
+   "meta": {
+    "chunks": [
+     1,
+     37,
+     721,
+     1440
+    ],
+    "compressor": {
+     "blocksize": 0,
+     "clevel": 5,
+     "cname": "lz4",
+     "id": "blosc",
+     "shuffle": 1
+    },
+    "dtype": "<f4",
+    "fill_value": "NaN",
+    "filters": null,
+    "order": "C",
+    "shape": [
+     552264,
+     37,
+     721,
+     1440
+    ],
+    "zarr_format": 2
+   }
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/temperature/.zarray",
+   "ok": true,
+   "meta": {
+    "chunks": [
+     1,
+     37,
+     721,
+     1440
+    ],
+    "compressor": {
+     "blocksize": 0,
+     "clevel": 5,
+     "cname": "lz4",
+     "id": "blosc",
+     "shuffle": 1
+    },
+    "dtype": "<f4",
+    "fill_value": "NaN",
+    "filters": null,
+    "order": "C",
+    "shape": [
+     552264,
+     37,
+     721,
+     1440
+    ],
+    "zarr_format": 2
+   }
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/specific_humidity/.zarray",
+   "ok": true,
+   "meta": {
+    "chunks": [
+     1,
+     37,
+     721,
+     1440
+    ],
+    "compressor": {
+     "blocksize": 0,
+     "clevel": 5,
+     "cname": "lz4",
+     "id": "blosc",
+     "shuffle": 1
+    },
+    "dtype": "<f4",
+    "fill_value": "NaN",
+    "filters": null,
+    "order": "C",
+    "shape": [
+     552264,
+     37,
+     721,
+     1440
+    ],
+    "zarr_format": 2
+   }
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/geopotential/.zarray",
+   "ok": true,
+   "meta": {
+    "chunks": [
+     1,
+     37,
+     721,
+     1440
+    ],
+    "compressor": {
+     "blocksize": 0,
+     "clevel": 5,
+     "cname": "lz4",
+     "id": "blosc",
+     "shuffle": 1
+    },
+    "dtype": "<f4",
+    "fill_value": "NaN",
+    "filters": null,
+    "order": "C",
+    "shape": [
+     552264,
+     37,
+     721,
+     1440
+    ],
+    "zarr_format": 2
+   }
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/time/.zarray",
+   "ok": true,
+   "meta": {
+    "chunks": [
+     69033
+    ],
+    "compressor": {
+     "blocksize": 0,
+     "clevel": 5,
+     "cname": "lz4",
+     "id": "blosc",
+     "shuffle": 1
+    },
+    "dtype": "<i8",
+    "fill_value": null,
+    "filters": null,
+    "order": "C",
+    "shape": [
+     552264
+    ],
+    "zarr_format": 2
+   }
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/level/.zarray",
+   "ok": true,
+   "meta": {
+    "chunks": [
+     37
+    ],
+    "compressor": {
+     "blocksize": 0,
+     "clevel": 5,
+     "cname": "lz4",
+     "id": "blosc",
+     "shuffle": 1
+    },
+    "dtype": "<i8",
+    "fill_value": null,
+    "filters": null,
+    "order": "C",
+    "shape": [
+     37
+    ],
+    "zarr_format": 2
+   }
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/latitude/.zarray",
+   "ok": true,
+   "meta": {
+    "chunks": [
+     721
+    ],
+    "compressor": {
+     "blocksize": 0,
+     "clevel": 5,
+     "cname": "lz4",
+     "id": "blosc",
+     "shuffle": 1
+    },
+    "dtype": "<f4",
+    "fill_value": "NaN",
+    "filters": null,
+    "order": "C",
+    "shape": [
+     721
+    ],
+    "zarr_format": 2
+   }
+  },
+  {
+   "step": "ar/1959-2022-full_37-1h-0p25deg-chunk-1.zarr-v2/longitude/.zarray",
+   "ok": true,
+   "meta": {
+    "chunks": [
+     1440
+    ],
+    "compressor": {
+     "blocksize": 0,
+     "clevel": 5,
+     "cname": "lz4",
+     "id": "blosc",
+     "shuffle": 1
+    },
+    "dtype": "<f4",
+    "fill_value": "NaN",
+    "filters": null,
+    "order": "C",
+    "shape": [
+     1440
+    ],
+    "zarr_format": 2
+   }
+  }
+ ]
+}

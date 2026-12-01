@@ -1,0 +1,417 @@
+{
+ "auditedAt": "2026-11-24T09:00:40Z",
+ "checks": [
+  {
+   "name": "A 原始CSV SHA-256 与 storms.json 一致",
+   "ok": true,
+   "detail": "83bf4b39a266b327"
+  },
+  {
+   "name": "B 利奇马10个时次逐字段独立对照",
+   "ok": true,
+   "detail": "全部一致"
+  },
+  {
+   "name": "C1 审计表'原始时次'口径=任意机构含O（与机构位口径不同）",
+   "ok": true,
+   "detail": "anyO=54698, cmaO=38560, tokyoO=41861；JSON originalPoints=52701"
+  },
+  {
+   "name": "C2 'CMA缺测@原始时次'两种口径数值不同（统计标签需修正）",
+   "ok": true,
+   "detail": "anyO口径=12213（JSON=10216）, CMA位口径=19"
+  },
+  {
+   "name": "D LANDFALL==0 时次数(22) != 连续陆地段数(3) != 官方登陆次数(2)",
+   "ok": true,
+   "detail": "时次=22, 段=3, 官方公布登陆=2（温岭/黄岛，见CMA通报）"
+  },
+  {
+   "name": "E maxCat=9 的风暴存在（层次分类须把温带单列，不能排在超强台风之上）",
+   "ok": true,
+   "detail": "4 场: OGDEN1984, UNNAMED1985, SON-TINH2024, BARIJAT2024"
+  },
+  {
+   "name": "F 复现：空风速在抽查表被格式化为 0.0（数据本身为 null）",
+   "ok": true,
+   "detail": "idx0 cma_json=None 但抽查表 m/s 列=0.0"
+  },
+  {
+   "name": "G 24h强度变化存在足够同口径配对（M2 特征可行）",
+   "ok": true,
+   "detail": "CMA原始时次=38541, 严格24h配对=33003"
+  }
+ ],
+ "lekima_spot_table": [
+  {
+   "idx": 0,
+   "iso": "2019-08-02 06:00:00",
+   "iflag": "_O_____________",
+   "latlon_raw": [
+    14.5,
+    134.3
+   ],
+   "latlon_json": [
+    14.5,
+    134.3
+   ],
+   "cma_raw": null,
+   "cma_json": null,
+   "cat_raw": null,
+   "cat_json": null,
+   "tokyo_raw": null,
+   "jma_json": null,
+   "jma_expected": null,
+   "lf_raw": 965.0,
+   "lf_json": 965,
+   "nature_raw": "TS",
+   "nature_json": "TS",
+   "cmaOrig_json": false,
+   "cmaOrig_expected": false,
+   "interp_json": false,
+   "anyO": true
+  },
+  {
+   "idx": 1,
+   "iso": "2019-08-02 09:00:00",
+   "iflag": "_P_____________",
+   "latlon_raw": [
+    14.5,
+    134.1
+   ],
+   "latlon_json": [
+    14.5,
+    134.1
+   ],
+   "cma_raw": null,
+   "cma_json": null,
+   "cat_raw": null,
+   "cat_json": null,
+   "tokyo_raw": null,
+   "jma_json": null,
+   "jma_expected": null,
+   "lf_raw": 931.0,
+   "lf_json": 931,
+   "nature_raw": "TS",
+   "nature_json": "TS",
+   "cmaOrig_json": false,
+   "cmaOrig_expected": false,
+   "interp_json": true,
+   "anyO": false
+  },
+  {
+   "idx": 2,
+   "iso": "2019-08-02 12:00:00",
+   "iflag": "_O_____________",
+   "latlon_raw": [
+    14.4,
+    133.8
+   ],
+   "latlon_json": [
+    14.4,
+    133.8
+   ],
+   "cma_raw": null,
+   "cma_json": null,
+   "cat_raw": null,
+   "cat_json": null,
+   "tokyo_raw": null,
+   "jma_json": null,
+   "jma_expected": null,
+   "lf_raw": 908.0,
+   "lf_json": 908,
+   "nature_raw": "TS",
+   "nature_json": "TS",
+   "cmaOrig_json": false,
+   "cmaOrig_expected": false,
+   "interp_json": false,
+   "anyO": true
+  },
+  {
+   "idx": 25,
+   "iso": "2019-08-05 09:00:00",
+   "iflag": "OPPPP__________",
+   "latlon_raw": [
+    18.6,
+    129.6
+   ],
+   "latlon_json": [
+    18.6,
+    129.6
+   ],
+   "cma_raw": 44.0,
+   "cma_json": 44,
+   "cat_raw": 2.0,
+   "cat_json": 2,
+   "tokyo_raw": 45.0,
+   "jma_json": null,
+   "jma_expected": null,
+   "lf_raw": 757.0,
+   "lf_json": 757,
+   "nature_raw": "TS",
+   "nature_json": "TS",
+   "cmaOrig_json": false,
+   "cmaOrig_expected": false,
+   "interp_json": false,
+   "anyO": true
+  },
+  {
+   "idx": 50,
+   "iso": "2019-08-08 12:00:00",
+   "iflag": "OOOOO__________",
+   "latlon_raw": [
+    24.4,
+    124.9
+   ],
+   "latlon_json": [
+    24.4,
+    124.9
+   ],
+   "cma_raw": 120.0,
+   "cma_json": 120,
+   "cat_raw": 6.0,
+   "cat_json": 6,
+   "tokyo_raw": 105.0,
+   "jma_json": 105,
+   "jma_expected": 105,
+   "lf_raw": 282.0,
+   "lf_json": 282,
+   "nature_raw": "TS",
+   "nature_json": "TS",
+   "cmaOrig_json": true,
+   "cmaOrig_expected": true,
+   "interp_json": false,
+   "anyO": true
+  },
+  {
+   "idx": 59,
+   "iso": "2019-08-09 15:00:00",
+   "iflag": "PPOPP__________",
+   "latlon_raw": [
+    27.9,
+    121.7
+   ],
+   "latlon_json": [
+    27.9,
+    121.7
+   ],
+   "cma_raw": 97.0,
+   "cma_json": 97,
+   "cat_raw": 5.0,
+   "cat_json": 5,
+   "tokyo_raw": 88.0,
+   "jma_json": null,
+   "jma_expected": null,
+   "lf_raw": 0.0,
+   "lf_json": 0,
+   "nature_raw": "TS",
+   "nature_json": "TS",
+   "cmaOrig_json": true,
+   "cmaOrig_expected": true,
+   "interp_json": false,
+   "anyO": true
+  },
+  {
+   "idx": 73,
+   "iso": "2019-08-11 09:00:00",
+   "iflag": "PPOPP__________",
+   "latlon_raw": [
+    35.4,
+    120.0
+   ],
+   "latlon_json": [
+    35.4,
+    120.0
+   ],
+   "cma_raw": 44.0,
+   "cma_json": 44,
+   "cat_raw": 2.0,
+   "cat_json": 2,
+   "tokyo_raw": 45.0,
+   "jma_json": null,
+   "jma_expected": null,
+   "lf_raw": 0.0,
+   "lf_json": 0,
+   "nature_raw": "TS",
+   "nature_json": "TS",
+   "cmaOrig_json": true,
+   "cmaOrig_expected": true,
+   "interp_json": false,
+   "anyO": true
+  },
+  {
+   "idx": 83,
+   "iso": "2019-08-12 15:00:00",
+   "iflag": "_POP___________",
+   "latlon_raw": [
+    37.1,
+    119.6
+   ],
+   "latlon_json": [
+    37.1,
+    119.6
+   ],
+   "cma_raw": 38.0,
+   "cma_json": 38,
+   "cat_raw": 2.0,
+   "cat_json": 2,
+   "tokyo_raw": null,
+   "jma_json": null,
+   "jma_expected": null,
+   "lf_raw": 0.0,
+   "lf_json": 0,
+   "nature_raw": "TS",
+   "nature_json": "TS",
+   "cmaOrig_json": true,
+   "cmaOrig_expected": true,
+   "interp_json": false,
+   "anyO": true
+  },
+  {
+   "idx": 99,
+   "iso": "2019-08-14 15:00:00",
+   "iflag": "_P_____________",
+   "latlon_raw": [
+    38.5,
+    121.8
+   ],
+   "latlon_json": [
+    38.5,
+    121.8
+   ],
+   "cma_raw": null,
+   "cma_json": null,
+   "cat_raw": null,
+   "cat_json": null,
+   "tokyo_raw": null,
+   "jma_json": null,
+   "jma_expected": null,
+   "lf_raw": 47.0,
+   "lf_json": 47,
+   "nature_raw": "ET",
+   "nature_json": "ET",
+   "cmaOrig_json": false,
+   "cmaOrig_expected": false,
+   "interp_json": true,
+   "anyO": false
+  },
+  {
+   "idx": 100,
+   "iso": "2019-08-14 18:00:00",
+   "iflag": "_O_____________",
+   "latlon_raw": [
+    38.4,
+    121.9
+   ],
+   "latlon_json": [
+    38.4,
+    121.9
+   ],
+   "cma_raw": null,
+   "cma_json": null,
+   "cat_raw": null,
+   "cat_json": null,
+   "tokyo_raw": null,
+   "jma_json": null,
+   "jma_expected": null,
+   "lf_raw": null,
+   "lf_json": null,
+   "nature_raw": "ET",
+   "nature_json": "ET",
+   "cmaOrig_json": false,
+   "cmaOrig_expected": false,
+   "interp_json": false,
+   "anyO": true
+  }
+ ],
+ "iflag_stats": {
+  "rows": 100432,
+  "anyO": 54698,
+  "cmaO": 38560,
+  "tokyoO": 41861,
+  "cma_null_at_anyO": 12213,
+  "cma_null_at_cmaO": 19,
+  "json_cmaMissingOriginalPoints": 10216,
+  "json_originalPoints": 52701
+ },
+ "landfall": {
+  "official_definition": "LANDFALL: nearest location to land within next timestep (usually 3 hours); =0 landfall within 3 hours; >0 no landfall within next 3 hours (IBTrACS v04r01 column documentation, col 16)",
+  "lekima_lf_distribution": {
+   ">0": 78,
+   "0": 22,
+   "null": 1
+  },
+  "lekima_lf0_timesteps": 22,
+  "lekima_lf0_episodes": 3,
+  "episode_start_idx": [
+   59,
+   73,
+   83
+  ],
+  "json_field_name": "landfalls（命名易被误读为登陆次数）"
+ },
+ "maxcat9_storms": [
+  {
+   "sid": "1984277N07151",
+   "name": "OGDEN",
+   "season": 1984,
+   "peak_cma_kt": 68,
+   "cat_at_peak": 9,
+   "nature_at_peak": "MX",
+   "natures": {
+    "DS": 28,
+    "TS": 21,
+    "MX": 12
+   }
+  },
+  {
+   "sid": "1985244N27124",
+   "name": "UNNAMED",
+   "season": 1985,
+   "peak_cma_kt": 29,
+   "cat_at_peak": 9,
+   "nature_at_peak": "ET",
+   "natures": {
+    "TS": 14,
+    "ET": 15
+   }
+  },
+  {
+   "sid": "2024224N27154",
+   "name": "SON-TINH",
+   "season": 2024,
+   "peak_cma_kt": 44,
+   "cat_at_peak": 9,
+   "nature_at_peak": "ET",
+   "natures": {
+    "TS": 16,
+    "MX": 20,
+    "ET": 19
+   }
+  },
+  {
+   "sid": "2024278N11150",
+   "name": "BARIJAT",
+   "season": 2024,
+   "peak_cma_kt": 48,
+   "cat_at_peak": 9,
+   "nature_at_peak": "ET",
+   "natures": {
+    "DS": 4,
+    "MX": 7,
+    "TS": 45,
+    "ET": 34
+   }
+  }
+ ],
+ "spot_check_format_bug": {
+  "expression": "(tr['cma'][i] or 0) * KT2MS",
+  "null_wind_display": 0.0,
+  "expected": "null/缺测",
+  "location": "scripts/build_data.py 人工抽查表生成行"
+ },
+ "delta24h": {
+  "cma_original_times": 38541,
+  "valid_24h_pairs": 33003
+ }
+}

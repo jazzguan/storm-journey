@@ -1,0 +1,17 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 原始数据与打包归档（体积大，前端运行不需要；见 README「重建轨迹数据」）
+/data/
+/.raw-cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db

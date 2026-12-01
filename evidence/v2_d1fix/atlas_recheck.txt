@@ -1,0 +1,11 @@
+shot 01_multivariate
+shot 02_pca
+shot 03_hierarchy
+shot 04_network
+shot 05_field2d
+shot 06_volume
+shot 07_text
+shot 08_evidence
+selection: 选中 0 -> 选中 9
+console errors: 0
+screenshots -> D:\Project\storm-journey\evidence\v2_atlas
