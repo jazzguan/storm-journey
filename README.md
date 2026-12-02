@@ -101,6 +101,8 @@ npm run preview    # 预览生产构建 http://127.0.0.1:4173
 npm run typecheck  # 仅类型检查
 ```
 
+Windows 离线展示：先 `npm run build`，再双击 `启动展示.cmd`。它用 Python 内置服务器托管 `dist/` 并自动打开浏览器（仓库不含 `dist/`，需本地构建一次）。
+
 重建轨迹数据（**可选**，需要原始 CSV，未随仓库提供）：
 
 ```bash
