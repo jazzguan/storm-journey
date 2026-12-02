@@ -37,6 +37,18 @@ npm run dev
 
 图谱八个页签与故事章节、探索选中状态共享同一份「选中风暴」状态，跨模块联动高亮。
 
+### 课堂演示：两个可以现场操作的实验
+
+**二维场阈值实验**：拖动风速阈值，等值线随 Marching Squares 重算，同时给出达标格点数与占比；把 08/08 固定为参照后切到 08/10，两个时次按同一阈值一起重算并显示相差多少个百分点；点击地图可放大到一个真实网格，看四角采样值和等值线从哪两条边穿过。
+
+![850 hPa 风速场与同阈值参照](docs/shots/field_threshold_comparison.png)
+
+**迁移网络矩阵重排**：邻接矩阵支持「经过场数」与「从西到东」两种排序，切换后同一条有向边（如 132.5°E 12.5°N → 127.5°E 12.5°N，191 场）仍与地图箭头、风暴名单对应；矩阵标签按实际网格大小取中心坐标（2.5°/5°/10° 均可）。
+
+![重排后的邻接矩阵](docs/shots/network_matrix_order.png)
+
+完整五分钟讲稿、讲义页码与可复算数字见 [课堂展示指南](docs/课堂展示指南.md)。
+
 ## 数据说明
 
 | 数据 | 内容 | 规模 / 范围 |
@@ -112,15 +124,18 @@ python scripts/explore_locate_check.py # 定位（播放后/播放中）
 python scripts/color_audit.py          # 色带单调性与对比度
 python scripts/visual_check.py         # 响应式与减少动效
 python scripts/perf_check.py           # 首屏与体渲染性能
+python scripts/check_course_demo.py    # 课堂演示数字独立复算（纯 Python，不需浏览器）
+python scripts/check_field_network.py  # 二维场阈值实验 + 迁移矩阵重排（24 项）
 ```
 
-当前基线：功能测试 **43/43**、数据校验 **25/25**、图谱 **0 控制台错误**、T1–T9 **全通过**、生产构建成功。
+当前基线：功能测试 **43/43**、数据校验 **25/25**、图谱 **0 控制台错误**、T1–T9 **全通过**、二维场/迁移网络专项 **24/24**、生产构建成功。
 
 ## 文档
 
 | 文档 | 内容 |
 | --- | --- |
 | [final_report.md](docs/final_report.md) | 最终报告（Problem → Data → Task → Design → AI → Validation → Insight） |
+| [课堂展示指南.md](docs/课堂展示指南.md) | 五分钟课堂演示脚本、课程讲义页码、可复算数字 |
 | [methods.md](docs/methods.md) | 数据来源、口径、算法与设计权衡 |
 | [validation.md](docs/validation.md) | 全部验证项与证据路径 |
 | [data_audit.md](docs/data_audit.md) | D1 轨迹审计（8 项）与口径修正 |
