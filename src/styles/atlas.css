@@ -104,6 +104,48 @@
 .field-tick { background: var(--bg-2); border: 1px solid var(--line); color: var(--text-3); border-radius: 4px; padding: 2px 5px; font-size: 10px; cursor: pointer; font-family: var(--font-mono); }
 .field-tick.on { border-color: var(--accent); color: var(--accent); }
 .field-tick.demo { box-shadow: inset 0 -2px 0 var(--warm); }
+.field2d { max-width: 1500px; margin: auto; }
+.matrix-order { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0; font-size: 12px; color: var(--text-2); }
+.field-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); gap: 18px; align-items: start; }
+.field-geography { min-width: 0; }
+.field-overlay { position: absolute; inset: 0; pointer-events: none; }
+.field-coordinate { fill: #a9bfd4; font: 11px var(--font-mono); paint-order: stroke; stroke: #071525; stroke-width: 2.5px; }
+.field-ctrl .atlas-num { width: 94px; }
+.field-map .field-legend, .field-map .field-probe { pointer-events: none; }
+.field-placeholder { display: grid; place-items: center; height: 412px; background: var(--bg-1); color: var(--text-2); }
+.field-analysis { border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--bg-1); }
+.field-analysis section { padding: 15px 18px; }
+.field-analysis p { font-size: 12px; line-height: 1.6; color: var(--text-2); }
+.threshold-heading, .threshold-range { display: flex; justify-content: space-between; align-items: baseline; }
+.threshold-heading { color: var(--text-1); font-weight: 600; font-size: 15px; }
+.threshold-heading b, .field-comparison b, .field-time-slider b { color: var(--accent); }
+.field-analysis input[type=range] { width: 100%; margin: 12px 0 0; accent-color: var(--accent); }
+.threshold-range, .cell-caption { color: var(--text-3); font-size: 11px; }
+.threshold-stat { display: flex; align-items: baseline; gap: 8px; margin-top: 10px; }
+.threshold-stat strong { font: 600 32px/1.25 var(--font-mono); color: var(--text-1); }
+.threshold-stat span { color: var(--text-2); font-size: 12px; }
+.field-count { margin: 3px 0 10px; font-variant-numeric: tabular-nums; }
+.field-comparison { border-left: 2px solid var(--accent); padding-left: 9px; margin-top: 8px; }
+.cell-section { border-top: 1px solid var(--line); }
+.cell-section h4 { font-size: 16px; }
+.cell-caption { margin-top: 2px; }
+.cell-diagram { display: block; width: 200px; height: 112px; margin: 7px auto; }
+.cell-diagram text { font: 12px var(--font-mono); fill: var(--text-1); }
+.cell-section .link-btn, .cell-section .cell-hint { margin-top: 5px; font-size: 12px; }
+.field-key { display: flex; align-items: center; gap: 6px 18px; flex-wrap: wrap; margin: 8px 0; font-size: 12px; color: var(--text-2); }
+.field-key span { display: inline-flex; align-items: center; gap: 6px; }
+.key-line { width: 20px; border-top: 2px solid #fff8dc; }
+.key-center, .key-cell { width: 9px; height: 9px; border: 2px solid #fff; border-radius: 50%; }
+.key-cell { border-color: #65f3f0; border-radius: 0; }
+.field-time-slider label { display: block; color: var(--text-2); font-size: 12px; }
+.field-time-slider b { margin-left: 6px; }
+.field-tick { flex: 1 0 auto; }
+@media (max-width: 800px) {
+  .field-layout { grid-template-columns: minmax(0, 1fr); }
+  .field-controls { gap: 8px 12px; }
+  .atlas-tabs { max-width: 100%; overflow-x: auto; }
+  .atlas-tab { flex-shrink: 0; }
+}
 
 /* M7 体绘制 */
 .vol-grid { display: grid; grid-template-columns: minmax(360px, 1.5fr) minmax(260px, 1fr); gap: 18px; }

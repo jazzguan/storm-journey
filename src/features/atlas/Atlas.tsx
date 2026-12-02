@@ -53,7 +53,7 @@ export function Atlas({ data, features: coast, initialTab }: { data: StormDatase
         </div>
       </div>
 
-      <div className="atlas-filter">
+      {tab !== 'field' && tab !== 'vol' && <div className="atlas-filter">
         <label className="atlas-f">
           <span>年份</span>
           <input type="number" className="atlas-num" value={state.F.y0} min={1980} max={state.F.y1}
@@ -77,14 +77,14 @@ export function Atlas({ data, features: coast, initialTab }: { data: StormDatase
           <input type="checkbox" checked={state.F.landfallOnly} onChange={(e) => dispatch({ type: 'filter', patch: { landfallOnly: e.target.checked } })} />
           <span>仅含陆地段</span>
         </label>
-      </div>
+      </div>}
 
       <div className="atlas-body">
         {tab === 'mv' && <Multivariate features={stormFeatures} />}
         {tab === 'pca' && <PCAView features={stormFeatures} />}
         {tab === 'hier' && <Hierarchy data={data} />}
         {tab === 'net' && <Network data={data} features={coast} />}
-        {tab === 'field' && <Field2d features={coast} />}
+        {tab === 'field' && <Field2d features={coast} storms={data} />}
         {tab === 'vol' && <Volume />}
         {tab === 'text' && <Text />}
         {tab === 'evid' && <Evidence data={data} />}

@@ -1,224 +1,127 @@
-// M6 二维场实验室：真实 ERA5 标量场填色 + 探针回查 + 矢量箭头 + 时间/气压层/变量控制。
-// 色带为顺序感知色带（见 docs/methods.md）；缺测(NaN)透明；地下层已掩膜。
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useStore } from '../../app/store'
-import { loadFieldManifest, loadFieldTimestep, slice2D, type FieldManifest, type FieldData } from '../../data/fields'
-import { useSize } from '../../components/ui'
-import { fitBounds, lonLatToPixel, pixelToLonLat, type Bounds } from '../map/projection'
+import { loadFieldManifest, loadFieldTimestep, slice2D, type FieldManifest, type FieldData, type FieldTimestep } from '../../data/fields'
 import type { GeoFeature } from '../../data/load'
+import type { StormDataset } from '../../data/types'
+import { toUTCShort } from '../../data/time'
+import { CellDiagram } from './CellDiagram'
+import { cornersAt, countAtThreshold, extractContour, type Cell } from './contours'
+import { FieldMap, type RGB } from './FieldMap'
 
-const BOUNDS: Bounds = { minLon: 108, maxLon: 140, minLat: 10, maxLat: 48 }
-const LEVELS = [1000, 925, 850, 700, 600, 500, 400, 300, 250, 200]
-const VARS: { id: 'wind' | 'rh' | 't'; label: string; unit: string }[] = [
-  { id: 'wind', label: '风速', unit: 'm/s' },
-  { id: 'rh', label: '相对湿度', unit: '%' },
-  { id: 't', label: '温度', unit: 'K' },
+type Variable = 'wind' | 'rh' | 't'
+interface VariableSpec { id: Variable; label: string; unit: string; range: [number, number]; stops: RGB[] }
+const VARS: VariableSpec[] = [
+  { id: 'wind', label: '风速', unit: 'm/s', range: [0, 50],
+    stops: [[8,8,20],[40,11,84],[101,21,110],[159,42,99],[212,72,66],[245,125,21],[250,193,39],[252,255,164]] },
+  { id: 'rh', label: '相对湿度', unit: '%', range: [0, 100],
+    stops: [[40,30,24],[96,78,48],[120,120,70],[70,140,110],[40,130,170],[90,170,220],[200,230,250]] },
+  { id: 't', label: '温度', unit: 'K', range: [200, 310],
+    stops: [[0,32,76],[0,52,110],[68,75,106],[121,99,106],[176,126,99],[232,158,82],[253,199,60],[253,243,93]] },
 ]
+interface Frame { time: FieldTimestep; data: FieldData }
 
-// 顺序色带（深→亮），分段线性；RH 0–100，wind 0–50，t 200–310
-function ramp(stops: [number, number, number][], t: number): [number, number, number] {
-  const x = Math.max(0, Math.min(1, t)) * (stops.length - 1)
-  const i = Math.min(stops.length - 2, Math.floor(x))
-  const f = x - i
-  const a = stops[i]
-  const b = stops[i + 1]
-  return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f]
-}
-// 感知均匀色带（OKLCH 亮度单调递增，色盲安全）：风速=inferno，温度=cividis，相对湿度=单调暖→冷
-const WIND_STOPS: [number, number, number][] = [[8, 8, 20], [40, 11, 84], [101, 21, 110], [159, 42, 99], [212, 72, 66], [245, 125, 21], [250, 193, 39], [252, 255, 164]]
-const RH_STOPS: [number, number, number][] = [[40, 30, 24], [96, 78, 48], [120, 120, 70], [70, 140, 110], [40, 130, 170], [90, 170, 220], [200, 230, 250]]
-const T_STOPS: [number, number, number][] = [[0, 32, 76], [0, 52, 110], [68, 75, 106], [121, 99, 106], [176, 126, 99], [232, 158, 82], [253, 199, 60], [253, 243, 93]]
-
-export function Field2d({ features }: { features: GeoFeature[] }) {
-  const { state, dispatch } = useStore()
+export function Field2d({ features, storms }: { features: GeoFeature[]; storms: StormDataset }) {
+  const { state, dispatch, bySid } = useStore()
   const [man, setMan] = useState<FieldManifest | null>(null)
-  const [data, setData] = useState<FieldData | null>(null)
-  const [err, setErr] = useState<string | null>(null)
-  const [probe, setProbe] = useState<{ i: number; j: number; val: number } | null>(null)
-  const [ref, size] = useSize<HTMLDivElement>()
-  const cv = useRef<HTMLCanvasElement>(null)
-  const W = size.w || 700
-  const H = 460
-
+  const [frame, setFrame] = useState<Frame | null>(null)
+  const [reference, setReference] = useState<Frame | null>(null)
+  const [err, setErr] = useState('')
+  const [thresholds, setThresholds] = useState({ wind: 20, rh: 80, t: 290 })
+  const [showLines, setShowLines] = useState(true)
+  const [picked, setPicked] = useState<Cell | null>(null)
+  const { timestep, level, vectors } = state.field
+  const spec = VARS.find(v => v.id === state.field.variable) ?? VARS[0]
+  const { id, unit, range } = spec
+  const threshold = thresholds[id]
+  const ts = man?.timesteps[timestep]
   useEffect(() => {
-    loadFieldManifest().then(setMan).catch((e) => setErr(String(e)))
+    loadFieldManifest().then(setMan).catch(e => setErr(String(e)))
   }, [])
   useEffect(() => {
-    if (!man) return
-    const ts = man.timesteps[state.field.timestep] ?? man.timesteps[0]
-    loadFieldTimestep(man, ts.tag).then(setData).catch((e) => setErr(String(e)))
-  }, [man, state.field.timestep])
+    if (!man || !ts) return
+    let current = true
+    setErr('')
+    loadFieldTimestep(man, ts.tag)
+      .then(data => { if (current) setFrame({ time: ts, data }) })
+      .catch(e => { if (current) setErr(String(e)) })
+    return () => { current = false }
+  }, [man, ts])
 
-  const view = useMemo(() => fitBounds(BOUNDS, { width: W, height: H }, 16, 16), [W])
-  const variable = state.field.variable
-  const level = state.field.level
+  const data = frame?.time.tag === ts?.tag ? frame?.data : undefined
+  const slice = useMemo(() => man && data ? slice2D(man, data, id, level) : null, [man, data, id, level])
+  const contour = useMemo(() => slice && extractContour(slice, threshold), [slice, threshold])
+  const stats = useMemo(() => slice && countAtThreshold(slice.grid, threshold), [slice, threshold])
+  const referenceSlice = useMemo(() => reference && man && slice2D(man, reference.data, id, level), [reference, man, id, level])
+  const baseline = useMemo(() => referenceSlice && countAtThreshold(referenceSlice.grid, threshold), [referenceSlice, threshold])
+  const delta = stats?.percent != null && baseline?.percent != null ? stats.percent - baseline.percent : null
+  const cell = picked ?? contour?.example ?? null
+  const hero = bySid.get(storms.protagonist.sid ?? '')
+  const track = hero && storms.tracks[hero.sid]
+  const trackIndex = track && hero && ts ? track.t.indexOf((Date.parse(ts.time) - Date.parse(hero.start)) / 3600000) : -1
+  const center = track && trackIndex >= 0 ? { lon: track.lon[trackIndex], lat: track.lat[trackIndex] } : null
+  const setTime = (t: number) => dispatch({ type: 'field', patch: { timestep: t } })
 
-  const slice = useMemo(() => {
-    if (!man || !data) return null
-    if (variable === 'rh') {
-      // rh 用全部 37 层中匹配 level（若不在 37 层则取最近）
-      const li = man.axes.level_hPa.indexOf(level)
-      const useLevel = li >= 0 ? level : man.axes.level_hPa.reduce((best, p) => Math.abs(p - level) < Math.abs(best - level) ? p : best, 1000)
-      return slice2D(man, data, 'rh', useLevel)
-    }
-    return slice2D(man, data, variable, level)
-  }, [man, data, variable, level])
-
-  const range = variable === 'wind' ? [0, 50] : variable === 'rh' ? [0, 100] : [200, 310]
-  const stops = variable === 'wind' ? WIND_STOPS : variable === 'rh' ? RH_STOPS : T_STOPS
-
-  // 绘制
-  useEffect(() => {
-    const c = cv.current
-    if (!c || !man || !slice) return
-    const dpr = Math.min(2, devicePixelRatio || 1)
-    c.width = W * dpr
-    c.height = H * dpr
-    const ctx = c.getContext('2d')!
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-    ctx.fillStyle = '#071525'
-    ctx.fillRect(0, 0, W, H)
-    const { grid, nlat, nlon } = slice
-    const lat = man.axes.lat
-    const lon = man.axes.lon
-    // 每个格点画矩形（lat 降序）
-    for (let i = 0; i < nlat; i++) {
-      for (let j = 0; j < nlon; j++) {
-        const v = grid[i * nlon + j]
-        if (Number.isNaN(v)) continue
-        const [x0, y0] = lonLatToPixel(view, { width: W, height: H }, lon[j] - 0.125, lat[i] + 0.125)
-        const [x1, y1] = lonLatToPixel(view, { width: W, height: H }, lon[j] + 0.125, lat[i] - 0.125)
-        const t = (v - range[0]) / (range[1] - range[0])
-        const [r, g, b] = ramp(stops, t)
-        ctx.fillStyle = `rgb(${r | 0},${g | 0},${b | 0})`
-        ctx.fillRect(x0, y0, Math.max(1, x1 - x0 + 0.5), Math.max(1, y1 - y0 + 0.5))
-      }
-    }
-    // 海岸线
-    ctx.strokeStyle = 'rgba(233,241,248,0.55)'
-    ctx.lineWidth = 0.8
-    for (const f of features) {
-      const g = f.geometry
-      const rings = g.type === 'Polygon' ? [g.coordinates as number[][][]] : (g.coordinates as number[][][][])
-      for (const poly of rings) for (const ring of poly) {
-        ctx.beginPath()
-        ring.forEach(([lo, la], k) => {
-          const [x, y] = lonLatToPixel(view, { width: W, height: H }, lo, la)
-          k === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y)
-        })
-        ctx.stroke()
-      }
-    }
-    // 矢量箭头（u/v 选定层）
-    if (state.field.vectors && data && variable !== 't') {
-      const sel = man.axes.selectedLevels_hPa.indexOf(level)
-      if (sel >= 0) {
-        const u = data.u
-        const v = data.v
-        const off = sel * nlat * nlon
-        ctx.strokeStyle = 'rgba(255,255,255,0.7)'
-        ctx.lineWidth = 0.8
-        for (let i = 2; i < nlat; i += 5) {
-          for (let j = 2; j < nlon; j += 5) {
-            const uu = u[off + i * nlon + j]
-            const vv = v[off + i * nlon + j]
-            if (Number.isNaN(uu) || Number.isNaN(vv)) continue
-            const [x, y] = lonLatToPixel(view, { width: W, height: H }, lon[j], lat[i])
-            const sp = Math.hypot(uu, vv)
-            const len = Math.min(14, 2 + sp * 0.4)
-            const dx = (uu / (sp || 1)) * len
-            const dy = (-vv / (sp || 1)) * len
-            ctx.beginPath()
-            ctx.moveTo(x - dx / 2, y - dy / 2)
-            ctx.lineTo(x + dx / 2, y + dy / 2)
-            ctx.stroke()
-          }
-        }
-      }
-    }
-    // 探针
-    if (probe) {
-      const [x, y] = lonLatToPixel(view, { width: W, height: H }, lon[probe.j], lat[probe.i])
-      ctx.strokeStyle = '#fff'
-      ctx.lineWidth = 1
-      ctx.beginPath(); ctx.moveTo(x - 7, y); ctx.lineTo(x + 7, y); ctx.moveTo(x, y - 7); ctx.lineTo(x, y + 7); ctx.stroke()
-    }
-  }, [man, slice, W, features, view, state.field.vectors, data, level, variable, probe, range, stops])
-
-  const onMove = (e: React.MouseEvent) => {
-    if (!man || !slice) return
-    const rect = (e.currentTarget as HTMLElement).getBoundingClientRect()
-    const mx = e.clientX - rect.left
-    const my = e.clientY - rect.top
-    const { lon, lat } = pixelToLonLat(view, { width: W, height: H }, mx, my)
-    const lat0 = man.axes.lat[0]
-    const lon0 = man.axes.lon[0]
-    const j = Math.round((lon - lon0) / 0.25)
-    const i = Math.round((lat0 - lat) / 0.25)
-    if (i >= 0 && i < slice.nlat && j >= 0 && j < slice.nlon) {
-      setProbe({ i, j, val: slice.grid[i * slice.nlon + j] })
-    } else setProbe(null)
-  }
-
-  const ts = man?.timesteps[state.field.timestep] ?? man?.timesteps[0]
-  const unit = VARS.find((v) => v.id === variable)?.unit ?? ''
-
-  return (
-    <div className="field2d">
-      <div className="mv-head">
-        <div>
-          <h3>二维场实验室 <span className="mv-en">ERA5 · 0.25°</span></h3>
-          <p className="mv-sub">真实 ERA5 压力层格点场（相对湿度由 q/T/p 按 ECMWF 公式计算）。移动鼠标探针回查格点值；切换变量、气压层与时间。缺测与地下层透明。</p>
-        </div>
-      </div>
-      {err && <p className="mv-note" style={{ color: 'var(--danger)' }}>场数据加载失败：{err}</p>}
-      <div className="field-controls">
-        <div className="field-ctrl">
-          {VARS.map((v) => (
-            <button key={v.id} className={`chip ${variable === v.id ? 'on' : ''}`} onClick={() => dispatch({ type: 'field', patch: { variable: v.id } })}>{v.label}</button>
-          ))}
-        </div>
-        <label className="field-ctrl">
-          <span>气压层</span>
-          <select className="atlas-num" value={level} onChange={(e) => dispatch({ type: 'field', patch: { level: +e.target.value } })}>
-            {LEVELS.map((p) => <option key={p} value={p}>{p} hPa</option>)}
-          </select>
-        </label>
-        <label className="field-ctrl atlas-check">
-          <input type="checkbox" checked={state.field.vectors} onChange={(e) => dispatch({ type: 'field', patch: { vectors: e.target.checked } })} />
-          <span>风矢量</span>
-        </label>
-        {ts && <span className="field-time num">{ts.time.replace('T', ' ').replace(':00:00Z', ' UTC')}</span>}
-      </div>
-      <div ref={ref} className="field-map" style={{ height: H }}>
-        <canvas ref={cv} style={{ width: W, height: H, cursor: 'crosshair' }} onMouseMove={onMove} onMouseLeave={() => setProbe(null)} />
-        {probe && man && (
-          <div className="field-probe">
-            <b className="num">{Number.isNaN(probe.val) ? '缺测/地下' : `${probe.val.toFixed(1)} ${unit}`}</b>
-            <span>{man.axes.lat[probe.i].toFixed(2)}°N, {man.axes.lon[probe.j].toFixed(2)}°E · {level} hPa</span>
-          </div>
-        )}
-        <div className="field-legend">
-          <span>{range[0]}</span>
-          <div className="field-legend-bar" style={{ background: `linear-gradient(90deg, ${stops.map((s) => `rgb(${s[0]},${s[1]},${s[2]})`).join(',')})` }} />
-          <span>{range[1]} {unit}</span>
-        </div>
-      </div>
-      {man && (
-        <div className="field-time-slider">
-          <span className="mv-note">时间（6h 间隔，{man.timesteps.length} 时次）</span>
-          <input type="range" min={0} max={man.timesteps.length - 1} value={state.field.timestep}
-            onChange={(e) => dispatch({ type: 'field', patch: { timestep: +e.target.value } })} />
-          <div className="field-time-ticks">
-            {man.timesteps.map((t, i) => (
-              <button key={t.tag} className={`field-tick ${i === state.field.timestep ? 'on' : ''} ${t.demo ? 'demo' : ''}`}
-                onClick={() => dispatch({ type: 'field', patch: { timestep: i } })} title={t.time}>
-                {t.time.slice(5, 10).replace('-', '/')}
-              </button>
-            ))}
-          </div>
-        </div>
-      )}
+  return <div className="field2d">
+    <div className="mv-head"><div>
+      <h3>二维场实验室 <span className="mv-en">ERA5 · 0.25°</span></h3>
+      <p className="mv-sub">利奇马 · 2019 年 8 月 8—12 日。固定气压层，观察不同阈值下的等值线，再比较两个时次的达标格点。</p>
+    </div></div>
+    <div className="field-controls">
+      <div className="field-ctrl">{VARS.map(v =>
+        <button key={v.id} className={'chip ' + (id === v.id ? 'on' : '')} aria-pressed={id === v.id}
+          onClick={() => dispatch({ type: 'field', patch: { variable: v.id } })}>{v.label}</button>)}</div>
+      <label className="field-ctrl">气压层
+        <select className="atlas-num" value={level} onChange={e => dispatch({ type: 'field', patch: { level: +e.target.value } })}>
+          {(man?.axes.selectedLevels_hPa ?? [level]).map(p => <option key={p} value={p}>{p} hPa</option>)}
+        </select></label>
+      <label className="field-ctrl atlas-check"><input type="checkbox" checked={showLines} onChange={e=>setShowLines(e.target.checked)}/>等值线</label>
+      <label className="field-ctrl atlas-check"><input type="checkbox" checked={vectors} onChange={e=>dispatch({ type:'field', patch:{ vectors:e.target.checked } })}/>风矢量</label>
+      {ts && <span className="field-time">{toUTCShort(ts.time)} UTC</span>}
     </div>
-  )
+    <div className="field-layout">
+      <section className="field-geography" aria-label="利奇马时空场">
+        {man && data && slice && contour ? <FieldMap manifest={man} data={data} slice={slice} features={features}
+          stops={spec.stops} range={range} unit={unit} level={level} vectors={vectors}
+          segments={showLines ? contour.segments : []} cell={cell} onPick={setPicked} center={center} />
+        : <div className="field-placeholder" role="status">{err ? '场数据加载失败：' + err : '正在读取当前时次的 ERA5 格点…'}</div>}
+        <div className="field-key">
+          {showLines && <span><i className="key-line"/> {spec.label} {threshold} {unit} 等值线</span>}
+          {center && <span><i className="key-center"/> 利奇马中心 · IBTrACS</span>}
+          {cell && <span><i className="key-cell"/> 放大单元</span>}
+        </div>
+        {man && ts && <div className="field-time-slider">
+          <label>再分析时次 <b>{toUTCShort(ts.time)} UTC</b>
+            <input type="range" min={0} max={man.timesteps.length-1} value={timestep}
+              aria-label="时次" onChange={e=>setTime(+e.target.value)} /></label>
+          <div className="field-time-ticks">{man.timesteps.map((t,i) =>
+            <button key={t.tag} type="button" className={'field-tick '+(i === timestep ? 'on' : '')}
+              aria-label={toUTCShort(t.time)+' UTC'} aria-pressed={i===timestep}
+              title={toUTCShort(t.time)+' UTC'} onClick={()=>setTime(i)}>{t.time.slice(11,13) === '00' ? t.time.slice(5,10).replace('-','/') : t.time.slice(11,13)+'h'}</button>)}</div>
+        </div>}
+      </section>
+      <aside className="field-analysis">
+        <section>
+          <label className="threshold-heading" htmlFor="field-threshold">{spec.label}阈值 <b>{threshold} {unit}</b></label>
+          <input id="field-threshold" type="range" min={range[0]} max={range[1]} value={threshold} step="1"
+            onChange={e=>setThresholds({...thresholds,[id]:+e.target.value})} />
+          <div className="threshold-range"><span>{range[0]} {unit}</span><span>{range[1]} {unit}</span></div>
+          <div className="threshold-stat"><strong>{stats?.percent == null ? '—' : stats.percent.toFixed(2)+'%'}</strong><span>有效格点达到阈值</span></div>
+          <p className="field-count">{stats ? stats.above.toLocaleString()+' / '+stats.valid.toLocaleString()+' 个有效格点' : '等待读数'} · 按格点计数</p>
+          <button className="btn btn-ghost btn-sm" disabled={!data || !frame} onClick={()=>setReference(reference ? null : frame)}>
+            {reference ? '解除参照' : '固定当前时次作参照'}</button>
+          {reference && <p className="field-comparison">参照 {toUTCShort(reference.time.time)} UTC · {baseline?.percent?.toFixed(2) ?? '—'}%<br/>
+            当前相差 <b>{delta == null ? '—' : (delta>0?'+':'') + delta.toFixed(2)} 个百分点</b></p>}
+        </section>
+        <section className="cell-section"><h4>一个网格，四个采样值</h4>
+          {cell && slice && man ? <>
+            <div className="cell-caption">{man.axes.lat[cell.row].toFixed(2)}°N · {man.axes.lon[cell.col].toFixed(2)}°E 西北角 · {unit}</div>
+            <CellDiagram values={cornersAt(slice,cell)} threshold={threshold} unit={unit} />
+            <p>实心点 ≥ 阈值。沿跨过阈值的边插值，连接交点得到线段。</p>
+          </> : <p>{slice ? '此阈值下没有跨线单元。调节阈值或点击地图查看四角数值。' : '等待格点数据…'}</p>}
+          {picked ? <button className="link-btn" onClick={()=>setPicked(null)}>返回自动选取跨线单元</button>
+          : <p className="cell-hint">点击地图可固定单元，观察同一组数值。</p>}
+        </section>
+      </aside>
+    </div>
+  </div>
 }

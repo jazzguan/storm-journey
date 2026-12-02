@@ -230,7 +230,7 @@ export function buildChapters(m: StormMeta, t: StormTrack): Chapter[] {
         { label: 'CMA 风速缺测', value: `${mm.cmaMissing} 个时次`, sub: '主要位于编号前与停止编号后' },
       ],
       bounds: { minLon: 114, minLat: 30, maxLon: 128, maxLat: 42 },
-      atlas: { tab: 'field', label: '查看真实 ERA5 环境场', hint: '二维标量场 + 风矢量 · M6' },
+      atlas: { tab: 'field', label: '查看真实 ERA5 环境场', hint: '调节风速阈值，比较两个时次的等值线与格点占比 · M6' },
     },
     {
       id: 'ch5',
